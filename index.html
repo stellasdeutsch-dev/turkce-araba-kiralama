@@ -1,0 +1,1490 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Как взять машину в Турции, прочитать договор и знаки, заправиться и поговорить с полицейским по-турецки. Гайд с озвучкой и упражнениями.">
+<meta property="og:title" content="Турецкий за рулём: аренда авто, знаки, заправка">
+<meta property="og:description" content="Как взять машину в Турции, прочитать договор и знаки, заправиться и поговорить с полицейским по-турецки. Гайд с озвучкой и упражнениями.">
+<meta name="theme-color" content="#1d1d1d">
+<link rel="icon" href="media/logo.webp">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}</style>
+<title>Турецкий за рулём: аренда авто, знаки, заправка</title>
+<link rel="preload" href="assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Manrope';font-style:normal;font-weight:300 800;font-display:swap;src:url(assets/fonts/manrope-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:300 800;font-display:swap;src:url(assets/fonts/manrope-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:300 800;font-display:swap;src:url(assets/fonts/manrope-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+<script defer src="assets/gsap-bundle.min.js"></script>
+
+<style>
+:root{
+  --bg:#1d1d1d;--card:#282828;--card2:#323232;--line:#F7EEDF;--ink:#F7EEDF;--mut:#bdb5a8;--mut2:#8f887d;--dark:#1d1d1d;
+  --pink:#FF79D8;--yellow:#FFD569;--blue:#467AFF;--orange:#F7562C;--beige:#F7EEDF;--green:#9FC750;
+  --r:28px;--r2:20px;--wrap:1180px;--pad:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,li,small,span,b{hyphens:auto;-webkit-hyphens:auto}
+h1,h2,h3,h4{text-transform:none;font-weight:500;letter-spacing:-.025em;margin:0}
+p{margin:0 0 14px}
+a{color:inherit}
+button{font:inherit;color:inherit}
+img,video,svg{display:block;max-width:100%}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+@media(min-width:760px){:root{--pad:32px}}
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* colours */
+.c-pink{color:var(--pink)}.c-yellow{color:var(--yellow)}.c-blue{color:#7d9fff}.c-orange{color:var(--orange)}.c-green{color:var(--green)}
+.bg-pink{background:var(--pink)}.bg-yellow{background:var(--yellow)}.bg-blue{background:var(--blue)}.bg-orange{background:var(--orange)}.bg-beige{background:var(--beige)}.bg-green{background:var(--green)}
+.bg-pink,.bg-yellow,.bg-beige,.bg-green{color:var(--dark)}
+.bg-blue,.bg-orange{color:var(--beige)}
+.grain{position:relative;isolation:isolate}
+.grain::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;opacity:.22;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* progress + header */
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;z-index:80;pointer-events:none}
+.progress i{display:block;height:100%;width:100%;background:var(--pink);transform-origin:0 50%;transform:scaleX(0)}
+.top{position:sticky;top:0;z-index:60;background:var(--bg);padding:10px 0}
+.top .bar{display:flex;align-items:center;gap:8px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:17px;letter-spacing:-.01em;margin-right:auto;border-radius:999px;padding:6px 8px 6px 4px;transition:background-color .2s}
+.brand:hover{background:var(--card)}
+.brand svg{width:26px;height:22px}
+.pills{display:none;align-items:center;gap:4px;border:1.5px solid var(--line);border-radius:999px;padding:4px}
+.pills a{display:inline-flex;align-items:center;justify-content:center;height:34px;padding:0 14px;border-radius:999px;font-size:14px;text-decoration:none;transition:background-color .2s,color .2s}
+.pills a:hover{background:var(--ink);color:var(--dark)}
+@media(min-width:1000px){.pills{display:flex}}
+.tpill{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tpill b{font-weight:700}
+.tpill .lbl{display:none}
+@media(min-width:560px){.tpill .lbl{display:inline}}
+.routebtn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 6px 0 14px;border-radius:999px;border:1.5px solid var(--line);background:none;cursor:pointer;font-size:14px;transition:background-color .2s,color .2s}
+.routebtn .badge{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:28px;border-radius:999px;background:var(--yellow);color:var(--dark);font-weight:700;font-size:13px}
+.routebtn:hover{background:var(--ink);color:var(--dark)}
+.btn.topcta{display:none}
+@media(min-width:700px){.btn.topcta{display:inline-flex}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16px;line-height:1;border:1.5px solid transparent;cursor:pointer;text-decoration:none;transition:transform .2s ease,background-color .2s,color .2s,border-color .2s;text-align:center}
+.btn:hover{transform:translateY(-2px)}
+.btn.sm{min-height:40px;padding:0 16px;font-size:14px}
+.btn.pink{background:var(--pink);color:var(--dark)}.btn.pink:hover{background:#ff9be3}
+.btn.yellow{background:var(--yellow);color:var(--dark)}.btn.yellow:hover{background:#ffe08f}
+.btn.green{background:var(--green);color:var(--dark)}.btn.green:hover{background:#b4d872}
+.btn.orange{background:var(--orange);color:var(--beige)}.btn.orange:hover{background:#ff7350}
+.btn.ghost{border-color:var(--line);color:var(--ink);background:transparent}.btn.ghost:hover{background:var(--ink);color:var(--dark)}
+.btn.dark{background:var(--dark);color:var(--beige)}.btn.dark:hover{background:#000}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+
+/* sections */
+.sec{padding:64px 0}
+@media(min-width:900px){.sec{padding:96px 0}}
+.h2{hyphens:manual;-webkit-hyphens:manual;font-size:clamp(30px,7vw,62px);line-height:1.04;margin-bottom:20px}
+.h3{font-size:clamp(22px,4.6vw,32px);line-height:1.12;margin:34px 0 14px}
+.lead{font-size:17px;color:var(--ink)}
+.lead b,.txt b{font-weight:700}
+.txt p{font-size:16.5px}
+.mut{color:var(--mut)}
+.num{font-size:13px;color:var(--mut2);font-weight:600;letter-spacing:.02em}
+.secnum{display:inline-flex;align-items:center;justify-content:center;min-width:52px;height:30px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);font-size:13px;font-weight:600;margin-bottom:18px;color:var(--mut)}
+.formula{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-weight:600;font-size:16px;margin:18px 0}
+.formula span{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line)}
+.formula .eq{border:none;padding:0 2px;color:var(--mut)}
+.notetag{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:var(--pink)}
+.notetag.b{color:#7d9fff}
+.note{font-size:14px;color:var(--mut);margin-top:16px}
+
+/* cards */
+.card{background:var(--card);border-radius:var(--r);padding:22px}
+.ocard{border:1.5px solid var(--line);border-radius:var(--r);padding:22px}
+.hov{transition:transform .25s ease,background-color .25s,border-color .25s}
+.hov:hover{transform:translateY(-4px)}
+.ocard.hov:hover{border-color:var(--yellow)}
+.card.hov:hover{background:var(--card2)}
+.grid2{display:grid;gap:12px}
+@media(min-width:760px){.grid2{grid-template-columns:1fr 1fr}}
+.grid3{display:grid;gap:12px}
+@media(min-width:700px){.grid3{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.grid3{grid-template-columns:repeat(3,1fr)}}
+.split{display:grid;gap:24px;align-items:start}
+@media(min-width:960px){.split{grid-template-columns:1fr 1fr;gap:40px}}
+
+/* turkish examples */
+.tr{font-weight:650;font-size:18px;line-height:1.35}
+.ru{color:var(--mut);font-size:14.5px;line-height:1.4}
+.tl{color:var(--mut2);font-size:13px}
+.r{color:var(--yellow)}.a{color:var(--pink)}.a2{color:var(--green)}.q{color:var(--orange)}
+.bf{color:var(--mut);text-decoration:underline dotted;text-underline-offset:3px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:13px;color:var(--mut);margin:6px 0 18px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.ex{display:grid;grid-template-columns:42px 1fr;gap:12px;align-items:start;padding:14px 0;border-top:1px solid #3a3a3a}
+.ex:first-child{border-top:none}
+.say{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);background:transparent;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background-color .2s,color .2s,transform .2s;flex:none}
+.say .ic{width:18px;height:18px}
+.say:hover{background:var(--yellow);color:var(--dark);border-color:var(--yellow)}
+.say.on{background:var(--pink);color:var(--dark);border-color:var(--pink)}
+.bg-pink .say,.bg-yellow .say,.bg-green .say,.bg-beige .say{border-color:var(--dark)}
+.bg-pink .say:hover,.bg-yellow .say:hover,.bg-green .say:hover,.bg-beige .say:hover{background:var(--dark);color:var(--beige)}
+
+/* vocab grid */
+.vgrid{display:grid;gap:10px;grid-template-columns:1fr}
+@media(min-width:620px){.vgrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.vgrid{grid-template-columns:repeat(3,1fr)}}
+.vc{display:grid;grid-template-columns:1fr 42px;gap:4px 10px;align-items:center;background:var(--card);border-radius:var(--r2);padding:14px 14px 14px 18px}
+.vc .say{grid-row:1/4;grid-column:2}
+.vc .tr{font-size:17px}
+
+/* hero */
+.hero{padding:28px 0 40px}
+.hero-h{hyphens:manual;-webkit-hyphens:manual;font-size:clamp(36px,9.2vw,74px);line-height:1.02;font-weight:500;letter-spacing:-.035em;margin-bottom:22px}
+.hero-h .w{display:inline-block}
+.hero-h .dot{display:inline-flex}
+.dot{display:inline-flex;align-items:center;justify-content:center;width:.86em;height:.86em;border-radius:50%;vertical-align:-.08em;margin:0 .04em}
+.dot .ic{width:.46em;height:.46em;stroke-width:2.2}
+.hero .lead{font-size:18px;margin-bottom:22px}
+.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
+.meta div{border:1.5px solid var(--line);border-radius:var(--r2);padding:12px 10px;text-align:center;font-weight:700;font-size:18px;line-height:1.1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.meta small{font-weight:500;font-size:12px;color:var(--mut)}
+.stage{margin-top:22px;height:340px;border-radius:var(--r);overflow:hidden;position:relative}
+@media(min-width:960px){.hero .split{grid-template-columns:1.25fr .75fr}.stage{margin-top:0;height:100%;min-height:520px}}
+.road{position:absolute;left:0;right:0;bottom:46px;height:4px;background:repeating-linear-gradient(90deg,var(--dark) 0 22px,transparent 22px 40px);opacity:.55}
+.pcar{position:absolute;bottom:52px;left:8%;width:150px}
+.pcar svg{width:100%;height:auto;image-rendering:pixelated}
+.tag{position:absolute;display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 6px 0 16px;border-radius:999px;font-weight:600;font-size:15px;border:2px solid var(--dark);background:var(--beige);color:var(--dark);white-space:nowrap;cursor:pointer;transition:transform .25s}
+.tag:hover{transform:rotate(0deg) scale(1.05)!important}
+.tag .o{width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center}
+.tag .o .ic{width:15px;height:15px;stroke-width:2.2}
+.tag.outline{background:transparent}
+
+/* marquee */
+.marq{border-radius:var(--r);overflow:hidden;padding:22px 0}
+.marq .row{display:flex;gap:.4em;width:max-content;font-size:clamp(38px,8vw,86px);font-weight:500;letter-spacing:-.03em;line-height:1.1;animation:mq 38s linear infinite}
+.marq .row span{white-space:nowrap}
+.marq .sl{color:var(--beige);opacity:.8}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* story stack */
+.stack{display:grid;gap:18px}
+.scard{position:sticky;top:calc(76px + var(--i) * 14px);border-radius:var(--r);padding:26px 22px 24px;min-height:300px;display:flex;flex-direction:column;box-shadow:0 -1px 0 var(--bg)}
+.scard .num{color:inherit;opacity:.7;margin-bottom:auto}
+.scard p{font-size:18px;line-height:1.5;margin:18px 0 0}
+.scard p+p{margin-top:10px}
+.scard .ps{font-size:15px;opacity:.85}
+@media(min-width:900px){.scard{min-height:340px;padding:34px 40px}.scard p{font-size:21px}}
+
+/* route */
+.route{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:26px}
+@media(min-width:900px){.route{grid-template-columns:repeat(4,1fr)}}
+.rc{display:flex;flex-direction:column;justify-content:space-between;min-height:150px;border-radius:var(--r2);padding:16px;text-decoration:none;transition:transform .25s ease,filter .25s}
+.rc:hover{transform:translateY(-4px) rotate(-1deg)}
+.rc .num{color:inherit;opacity:.75}
+.rc b{font-weight:600;font-size:17px;line-height:1.2;letter-spacing:-.01em}
+.rc small{display:block;font-size:13px;opacity:.8;margin-top:6px;line-height:1.3}
+@media(min-width:900px){.rc{min-height:190px;padding:20px}.rc b{font-size:21px}}
+.rc.out{border:1.5px solid var(--line);color:var(--ink)}
+
+/* timeline */
+.tline{margin:26px 0 8px;padding:26px 18px 22px;border-radius:var(--r)}
+.track{position:relative;height:56px;margin:0 10px}
+.track .rail{position:absolute;left:0;right:0;top:27px;height:3px;background:#4a4a4a;border-radius:3px}
+.track .fill{position:absolute;left:0;top:27px;height:3px;width:100%;background:var(--yellow);border-radius:3px;transform-origin:0 50%;transform:scaleX(0)}
+.track .tk{position:absolute;top:20px;width:17px;height:17px;margin-left:-8px;border-radius:50%;background:var(--card);border:2px solid #666;transition:background-color .2s,border-color .2s}
+.track .tk.on{background:var(--yellow);border-color:var(--yellow)}
+.track .tk i{position:absolute;top:24px;left:50%;transform:translateX(-50%);font-style:normal;font-size:12px;color:var(--mut);white-space:nowrap}
+.track .car{position:absolute;top:0;left:0;width:44px;margin-left:-22px;color:var(--pink)}
+.track .car .ic{width:44px;height:26px;stroke-width:2}
+.tlend{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin-top:34px}
+.tlend div{border-radius:var(--r2);padding:12px;text-align:center;font-weight:650;font-size:15px;line-height:1.25}
+.tlend div small{display:block;font-weight:500;font-size:12px;opacity:.75}
+.tlend .ic{color:var(--mut)}
+
+/* flip cards */
+.flips{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:620px){.flips{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.flips{grid-template-columns:repeat(4,1fr)}}
+.flip{perspective:1100px;height:230px;cursor:pointer;border:none;background:none;padding:0;text-align:left}
+.flip .in{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .face{position:absolute;inset:0;border-radius:var(--r2);padding:18px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column}
+.flip .back{transform:rotateY(180deg)}
+.flip .face .tr{font-size:22px}
+.flip .face p{font-size:15px;margin:auto 0 0;line-height:1.4}
+.flip .hint{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;opacity:.75;margin-top:10px}
+.flip .hint .ic{width:15px;height:15px}
+.flip:hover .in{transform:rotateY(8deg)}
+.flip.on:hover .in{transform:rotateY(172deg)}
+@media (prefers-reduced-motion:reduce){.flip .in{transition:none}.flip:hover .in{transform:none}.flip.on:hover .in{transform:rotateY(180deg)}}
+
+/* table -> cards */
+.tbl{display:grid;gap:8px;margin-top:18px}
+.trow{display:grid;grid-template-columns:42px 1fr;gap:4px 12px;align-items:center;background:var(--card);border-radius:18px;padding:12px 14px;transition:background-color .2s}
+.trow:hover{background:var(--card2)}
+.trow .say{grid-row:1/4}
+.trow .tr{font-size:16.5px}
+.thead{display:none}
+@media(min-width:820px){
+  .trow{grid-template-columns:42px 1.2fr 1fr 1.5fr;gap:14px}
+  .trow .say{grid-row:auto}
+  .thead{display:grid;grid-template-columns:42px 1.2fr 1fr 1.5fr;gap:14px;padding:0 14px;font-size:12.5px;color:var(--mut2);font-weight:600}
+}
+
+/* builder */
+.builder{border-radius:var(--r);padding:22px 18px;margin:22px 0}
+.vsw{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.vsw button{height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-weight:600;transition:background-color .2s,color .2s}
+.vsw button:hover{background:var(--card2)}
+.vsw button[aria-pressed=true]{background:var(--ink);color:var(--dark)}
+.blocks{display:flex;flex-wrap:wrap;gap:10px 8px;align-items:flex-start;min-height:96px}
+.blk{display:flex;flex-direction:column;align-items:center;gap:6px}
+.blk b{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:52px;padding:0 12px;border-radius:16px;font-size:22px;font-weight:700;letter-spacing:-.01em}
+.blk small{font-size:11.5px;line-height:1.25;color:var(--mut);text-align:center;max-width:104px}
+.blk.gap{margin-left:10px}
+.blk.ghost b{border:1.5px dashed #5a5a5a;color:#7a7a7a;background:transparent}
+.k-root b{background:var(--yellow);color:var(--dark)}
+.k-buf b{background:transparent;border:1.5px dashed var(--line);color:var(--ink)}
+.k-a b{background:var(--pink);color:var(--dark)}
+.k-a2 b{background:var(--green);color:var(--dark)}
+.k-q b{background:var(--orange);color:var(--beige)}
+.k-w b{background:#4a4a4a;color:var(--ink)}
+.k-root b u{text-decoration:none;background:var(--dark);color:var(--yellow);border-radius:6px;padding:0 3px;margin:0 1px}
+.result{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:20px;padding-top:18px;border-top:1px solid #444}
+.result .tr{font-size:24px}
+.harm{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px;font-size:14px;color:var(--mut)}
+.opt{display:inline-flex;align-items:center;justify-content:center;min-width:52px;height:38px;padding:0 12px;border-radius:12px;border:1.5px dashed #5a5a5a;color:#8a8a8a;font-weight:700;font-size:16px;transition:background-color .3s,color .3s,border-color .3s}
+.opt.win{background:var(--pink);border-color:var(--pink);border-style:solid;color:var(--dark)}
+.opt.win2{background:var(--green);border-color:var(--green);border-style:solid;color:var(--dark)}
+
+/* sign plates */
+.signs{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:700px){.signs{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1000px){.signs{grid-template-columns:repeat(4,1fr)}}
+.sg{background:var(--card);border-radius:var(--r2);padding:14px;display:flex;flex-direction:column;gap:6px;transition:transform .25s,background-color .25s}
+.sg:hover{transform:translateY(-4px);background:var(--card2)}
+.sg .top2{display:flex;justify-content:space-between;align-items:flex-start;gap:6px}
+.sg svg.s{width:64px;height:64px}
+.sg .tr{font-size:15.5px;letter-spacing:.01em}
+.sg .ru{font-size:13.5px}
+.plate{display:flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:12px;font-weight:800;font-size:10px;text-align:center;line-height:1.1;padding:4px;letter-spacing:.02em}
+.signbig{display:flex;align-items:center;justify-content:center;min-height:86px;padding:14px 20px;border-radius:16px;background:var(--orange);color:var(--beige);font-weight:800;font-size:clamp(24px,6vw,40px);letter-spacing:.03em;text-align:center;border:3px solid var(--beige);margin-top:16px}
+
+/* inspection */
+.insp{display:grid;gap:16px;margin-top:20px}
+@media(min-width:860px){.insp{grid-template-columns:300px 1fr;align-items:start}}
+.carbox{border-radius:var(--r);padding:16px;display:flex;justify-content:center}
+.carbox svg{width:100%;max-width:240px;height:auto}
+.hs{cursor:pointer}
+.hs circle{fill:var(--dark);stroke:var(--beige);stroke-width:2.5;transition:fill .2s}
+.hs text{fill:var(--beige);font:700 13px Manrope,sans-serif;pointer-events:none}
+.hs:hover circle,.hs.on circle{fill:var(--orange)}
+.hs:focus{outline:none}.hs:focus-visible circle{stroke:var(--yellow);stroke-width:4}
+.ipanel{border-radius:var(--r);padding:22px}
+.ipanel .tr{font-size:28px}
+.chk{display:grid;gap:8px;margin-top:16px}
+.chk label{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:16px;padding:12px 14px;cursor:pointer;transition:background-color .2s}
+.chk label:hover{background:var(--card2)}
+.chk input{appearance:none;-webkit-appearance:none;width:24px;height:24px;border-radius:8px;border:1.5px solid var(--line);flex:none;display:grid;place-content:center;margin:0;cursor:pointer}
+.chk input:checked{background:var(--green);border-color:var(--green)}
+.chk input:checked::after{content:"";width:10px;height:6px;border-left:2.5px solid var(--dark);border-bottom:2.5px solid var(--dark);transform:rotate(-45deg) translate(1px,-1px)}
+
+/* hgs */
+.hgs{border-radius:var(--r);height:190px;position:relative;overflow:hidden;margin:22px 0}
+.hgs .lane{position:absolute;left:0;right:0;bottom:44px;height:3px;background:repeating-linear-gradient(90deg,var(--beige) 0 18px,transparent 18px 34px);opacity:.6}
+.hgs .booth{position:absolute;left:58%;bottom:44px;width:34px;height:84px;border-radius:8px 8px 0 0;background:var(--dark)}
+.hgs .bar{position:absolute;left:calc(58% + 30px);bottom:96px;width:110px;height:8px;border-radius:4px;background:repeating-linear-gradient(90deg,var(--orange) 0 14px,var(--beige) 14px 28px);transform-origin:0 50%}
+.hgs .hcar{position:absolute;left:4%;bottom:48px;width:96px;color:var(--dark)}
+.hgs .bip{position:absolute;left:calc(58% - 40px);top:16px;padding:6px 14px;border-radius:999px;background:var(--dark);color:var(--yellow);font-weight:700;font-size:15px;opacity:0}
+.hgs .rec{position:absolute;right:14px;top:14px;padding:6px 12px;border-radius:999px;background:var(--beige);color:var(--dark);font-weight:650;font-size:13px;opacity:0}
+
+/* dialogue */
+.chat{display:flex;flex-direction:column;gap:10px;margin:20px 0}
+.bub{max-width:88%;border-radius:22px;padding:12px 14px;display:grid;grid-template-columns:1fr 42px;gap:2px 10px;align-items:center}
+.bub .say{grid-row:1/3;grid-column:2}
+.bub.l{background:var(--card);border-bottom-left-radius:6px;align-self:flex-start}
+.bub.r{border-bottom-right-radius:6px;align-self:flex-end}
+.bub .tr{font-size:16.5px}
+.bub .who{font-size:12px;opacity:.7}
+
+/* sov */
+.sov{border-radius:var(--r);padding:22px 18px;margin:20px 0}
+.sovrow{display:flex;flex-wrap:wrap;gap:10px;min-height:66px}
+.chip{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;padding:8px 16px;border-radius:18px;border:1.5px solid var(--line);background:var(--bg);min-height:58px}
+.chip b{font-weight:700;font-size:18px}
+.chip small{font-size:12px;color:var(--mut)}
+.chip.vb{background:var(--orange);border-color:var(--orange);color:var(--beige)}
+.chip.vb small{color:var(--beige);opacity:.85}
+.sovlbl{font-size:14px;color:var(--mut);margin:0 0 12px}
+
+/* big numbers */
+.bign{display:flex;flex-direction:column;justify-content:space-between;min-height:200px;border-radius:var(--r);padding:22px}
+.bign b{font-size:clamp(64px,16vw,120px);font-weight:500;letter-spacing:-.04em;line-height:1}
+
+/* mistakes */
+.mist{display:grid;gap:10px}
+@media(min-width:760px){.mist{grid-template-columns:repeat(2,1fr)}}
+.mc{background:var(--card);border-radius:var(--r2);padding:18px}
+.mc .bad,.mc .good{display:flex;align-items:center;gap:10px;font-weight:650;font-size:17px;line-height:1.3}
+.mc .bad{color:#ff8f75;text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:rgba(255,143,117,.6)}
+.mc .good{color:var(--green);margin-top:6px}
+.mc .bad .ic,.mc .good .ic{width:20px;height:20px;flex:none}
+.mc p{font-size:14.5px;color:var(--mut);margin:10px 0 0}
+
+/* cheat sheet */
+.cheat{border-radius:var(--r);padding:24px 20px}
+.cheat li{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;padding:14px 0;border-top:1.5px solid rgba(29,29,29,.25);font-weight:600;font-size:16px;line-height:1.3}
+.cheat li:first-child{border-top:none}
+.cheat ul{list-style:none;margin:0;padding:0}
+.cheat .ic{color:var(--dark)}
+.cheat .tr{font-size:16.5px}
+
+/* exercises */
+.score{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:16px 0 18px}
+.score .sbar{flex:1 1 180px;height:10px;border-radius:99px;background:var(--card);overflow:hidden}
+.score .sbar i{display:block;height:100%;width:0;background:var(--green);transition:width .4s}
+.exlist{display:grid;gap:12px}
+@media(min-width:900px){.exlist{grid-template-columns:repeat(2,1fr)}}
+.exq{background:var(--card);border-radius:var(--r2);padding:18px;border:1.5px solid transparent;transition:border-color .2s}
+.exq.ok{border-color:var(--green)}.exq.no{border-color:var(--orange)}
+.exhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.exhead .type{font-size:12.5px;color:var(--mut2)}
+.exq .q{font-weight:600;font-size:17px;line-height:1.35;margin-bottom:12px}
+.opts{display:grid;gap:8px}
+.opts button{min-height:46px;padding:10px 14px;border-radius:14px;border:1.5px solid #555;background:transparent;text-align:left;cursor:pointer;font-weight:600;font-size:15.5px;transition:background-color .2s,border-color .2s,color .2s}
+.opts button:hover{border-color:var(--line);background:var(--card2)}
+.opts button.ok{background:var(--green);border-color:var(--green);color:var(--dark)}
+.opts button.no{background:var(--orange);border-color:var(--orange);color:var(--beige)}
+.opts button:disabled{cursor:default}
+.typein{display:flex;gap:8px;flex-wrap:wrap}
+.typein input{flex:1 1 160px;min-width:0;height:48px;border-radius:14px;border:1.5px solid #555;background:var(--bg);color:var(--ink);font:600 17px Manrope,sans-serif;padding:0 14px}
+.typein input:focus{outline:none;border-color:var(--yellow)}
+.trk{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.trk button{width:38px;height:38px;border-radius:10px;border:1.5px solid #555;background:transparent;cursor:pointer;font-weight:700;transition:background-color .2s}
+.trk button:hover{background:var(--card2)}
+.ord{display:flex;flex-wrap:wrap;gap:8px;min-height:50px}
+.ord.ans{border:1.5px dashed #555;border-radius:14px;padding:8px;margin-bottom:8px}
+.ord button{min-height:42px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-weight:650;transition:background-color .2s}
+.ord button:hover{background:var(--card2)}
+.why{margin-top:12px;font-size:14.5px;color:var(--ink);background:var(--bg);border-radius:14px;padding:12px 14px}
+.why b{font-weight:700}
+.mini{margin-top:22px}
+
+/* toggle cards */
+.tgl{display:flex;flex-direction:column;gap:12px;border:1.5px solid var(--line);border-radius:var(--r);padding:18px;background:transparent;text-align:left;cursor:pointer;width:100%;transition:transform .25s,border-color .25s,background-color .25s}
+.tgl:hover{transform:translateY(-3px);border-color:var(--yellow)}
+.sw{position:relative;width:54px;height:30px;border-radius:999px;border:1.5px solid var(--line);flex:none;transition:background-color .25s}
+.sw::after{content:"";position:absolute;top:3.5px;left:4px;width:20px;height:20px;border-radius:50%;background:var(--ink);transition:transform .25s}
+.tgl[aria-checked=true] .sw,.tgl[aria-expanded=true] .sw{background:var(--blue);border-color:var(--blue)}
+.tgl[aria-checked=true] .sw::after,.tgl[aria-expanded=true] .sw::after{transform:translateX(23px)}
+.tgl h4{font-size:20px;line-height:1.2;font-weight:600}
+.tgl p{font-size:15px;color:var(--mut);margin:0}
+.tgl .more{display:none;color:var(--ink)}
+.tgl[aria-expanded=true] .more{display:block}
+.tgl[aria-checked=true]{border-color:var(--blue);background:rgba(70,122,255,.08)}
+
+/* ad */
+.ad .h2{max-width:none}
+.facts{display:grid;gap:10px;grid-template-columns:1fr}
+@media(min-width:620px){.facts{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.facts{grid-template-columns:repeat(3,1fr)}}
+.fact{border-radius:var(--r2);padding:18px;min-height:170px;display:flex;flex-direction:column;transition:transform .25s}
+.fact:hover{transform:translateY(-4px) rotate(-.6deg)}
+.fact .n{font-size:clamp(48px,12vw,68px);font-weight:500;letter-spacing:-.04em;line-height:1;margin:auto 0 8px;font-variant-numeric:tabular-nums}
+.fact b{font-weight:650;font-size:17px;line-height:1.25}
+.fact small{font-size:13.5px;opacity:.82;line-height:1.35;margin-top:4px;display:block}
+.fact .top3{display:flex;justify-content:space-between;align-items:center}
+.bars{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-items:end;height:260px;margin-top:20px;padding:0 4px}
+.bars .bcol{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:8px}
+.bars .bx{width:100%;border-radius:16px 16px 6px 6px;transform-origin:50% 100%;display:flex;align-items:flex-start;justify-content:center;padding-top:10px;font-weight:700;font-size:18px}
+.bars small{font-size:12px;color:var(--mut);text-align:center;line-height:1.25}
+.vids{display:grid;gap:12px}
+@media(min-width:860px){.vids{grid-template-columns:repeat(3,1fr)}}
+.vid{border-radius:var(--r2);overflow:hidden;background:var(--card);border:1.5px solid #3a3a3a;transition:transform .25s,border-color .25s}
+.vid:hover{transform:translateY(-4px);border-color:var(--line)}
+.vid video{width:100%;aspect-ratio:1100/524;object-fit:cover;background:#111}
+.vid p{margin:0;padding:12px 14px;font-weight:600;font-size:15px}
+.revs{display:grid;gap:12px}
+@media(min-width:760px){.revs{grid-template-columns:1fr 1fr}}
+.rev{border-radius:var(--r2);overflow:hidden;background:#17212b;border:1.5px solid #3a3a3a;transition:transform .25s}
+.rev:hover{transform:translateY(-4px)}
+.rev img{width:100%;height:auto}
+.rev p{margin:0;padding:10px 14px;font-size:13px;color:var(--mut)}
+.price{border-radius:var(--r);padding:26px 22px;display:grid;gap:18px}
+@media(min-width:900px){.price{grid-template-columns:1.1fr .9fr;align-items:center;padding:40px}}
+.price .big{font-size:clamp(76px,20vw,150px);font-weight:500;letter-spacing:-.05em;line-height:.9}
+.price ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.price li{display:flex;align-items:center;gap:10px;font-weight:600;font-size:16px}
+.calc{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:6px}
+.calc div{border:1.5px solid var(--dark);border-radius:18px;padding:12px;text-align:center;font-size:13px;line-height:1.3;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.calc b{font-size:28px;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+.adtimer{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;border-radius:var(--r);padding:18px 20px;margin:22px 0}
+.adtimer .clock{font-size:clamp(34px,9vw,54px);font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.03em;line-height:1}
+.adtimer p{margin:0;font-size:15px;line-height:1.4}
+.buybar{position:fixed;left:50%;bottom:14px;z-index:70;transform:translate(-50%,140%);display:flex;align-items:center;gap:10px;padding:6px 6px 6px 18px;border-radius:999px;background:var(--beige);color:var(--dark);font-weight:650;font-size:15px;transition:transform .35s ease;white-space:nowrap;max-width:calc(100% - 20px)}
+.buybar.on{transform:translate(-50%,0)}
+.buybar .btn{min-height:42px;padding:0 18px}
+@media (prefers-reduced-motion:reduce){.buybar{transition:none}}
+
+/* route sheet */
+.sheet{position:fixed;inset:0;z-index:90;display:none}
+.sheet.on{display:block}
+.sheet .bd{position:absolute;inset:0;background:rgba(0,0,0,.6)}
+.sheet .pn{position:absolute;right:10px;top:10px;bottom:10px;width:min(420px,calc(100% - 20px));background:var(--card);border-radius:var(--r);padding:18px;overflow-y:auto}
+.sheet .ph{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.sheet .ph h3{font-size:22px}
+.xbtn{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:transparent;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background-color .2s,color .2s}
+.xbtn:hover{background:var(--ink);color:var(--dark)}
+.sheet ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.sheet a{display:flex;align-items:center;gap:12px;padding:12px;border-radius:16px;text-decoration:none;transition:background-color .2s}
+.sheet a:hover{background:var(--card2)}
+.sheet a.cur{background:var(--bg)}
+.sheet a i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:28px;border-radius:999px;font-size:12px;font-weight:700;color:var(--dark)}
+
+/* footer */
+.foot{padding:20px 0 90px}
+.foot .grid{display:grid;gap:12px}
+@media(min-width:860px){.foot .grid{grid-template-columns:1fr 1.6fr}}
+.foot .card{min-height:200px;display:flex;flex-direction:column}
+.foot ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:2px}
+.foot ul a{display:inline-flex;font-size:14px;padding:5px 0;text-decoration:none;color:var(--mut);transition:color .2s}
+.foot ul a:hover{color:var(--ink)}
+.rounds{display:flex;gap:10px;margin-top:auto;padding-top:18px;flex-wrap:wrap}
+.rounds a{width:52px;height:52px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:var(--dark);transition:transform .2s}
+.rounds a:hover{transform:translateY(-3px) rotate(-8deg)}
+.foot .copy{margin-top:auto;padding-top:14px;font-size:12.5px;color:var(--mut2);text-align:right}
+
+.toast{position:fixed;left:50%;bottom:80px;transform:translate(-50%,20px);background:var(--beige);color:var(--dark);padding:10px 16px;border-radius:14px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:95;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}.marq .row{transform:none}}
+
+.flip{display:block;width:100%}
+.flip .face .pc{display:block;font-size:15px;margin:auto 0 0;line-height:1.4}
+.flip .face .pc.hint{display:inline-flex;margin-top:10px}
+.tgl .t4{display:block;font-size:20px;line-height:1.2;font-weight:600;letter-spacing:-.015em}
+.tgl .pc{display:block;font-size:15px;color:var(--mut)}
+.tgl .pc.more{display:none;color:var(--ink)}
+.tgl[aria-expanded=true] .pc.more{display:block}
+.bars .bxw{flex:1;width:100%;display:flex;align-items:flex-end;min-height:0}
+.bars .bx{height:auto}
+@media(max-width:480px){.brand .bt2{display:none}.routebtn{font-size:13px;padding-left:12px}}
+
+/* section visual cards */
+.shead{display:grid;gap:18px;margin-bottom:24px}
+.shead .vis{margin-bottom:0}
+@media(min-width:960px){.shead{grid-template-columns:1.25fr .75fr;align-items:end;gap:36px}}
+.shead .h2{margin-bottom:0}
+.vis{position:relative;height:230px;border-radius:var(--r);overflow:hidden;margin-bottom:22px}
+@media(min-width:960px){.vis{height:270px;margin-bottom:0}}
+.vis .tag{height:38px;font-size:14px;padding:0 5px 0 14px}
+.vis .tag .o{width:28px;height:28px}
+.vis .t1{left:6%;top:9%;transform:rotate(-7deg)}
+.vis .t2{right:5%;top:12%;transform:rotate(7deg)}
+.vis .tag{z-index:2}
+.vis .t3{left:8%;bottom:11%;transform:rotate(4deg)}
+.pix{position:absolute;display:block}
+.pix svg{width:100%;height:auto}
+.vis .pix{right:7%;bottom:9%;width:104px;z-index:1}
+.vis .pix.w{width:150px}
+.tag .o.bg-blue .ic,.tag .o.bg-orange .ic{color:var(--beige)}
+.scard .pix{position:absolute;right:20px;top:20px;width:64px}
+@media(min-width:900px){.scard .pix{width:84px;right:34px;top:30px}}
+.marq.rev .row{animation-direction:reverse}
+.marq.ink .row span{color:var(--dark)}
+.marq.ink .row .sl{color:var(--beige);opacity:1}
+.bandwrap{margin:8px 0}
+</style>
+
+</head>
+<body>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M3 13l2.2-5.2A2 2 0 0 1 7 6.5h10a2 2 0 0 1 1.8 1.3L21 13v4.5h-2.2M3 13v4.5h2.2M3 13h18"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/><path d="M9.3 17.5h5.4"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l2 2M14 9l2 2"/></symbol>
+  <symbol id="i-fuel" viewBox="0 0 24 24"><path d="M4 20V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v15M3 20h12M4 10h10M14 8l3 2v7a1.5 1.5 0 0 0 3 0V9l-3-3"/></symbol>
+  <symbol id="i-sign" viewBox="0 0 24 24"><path d="M8.3 3h7.4L21 8.3v7.4L15.7 21H8.3L3 15.7V8.3z"/><path d="M8 12h8"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-siren" viewBox="0 0 24 24"><path d="M6 18v-5a6 6 0 0 1 12 0v5M4 18h16v3H4zM12 3v2M4.5 6l1.4 1.4M19.5 6l-1.4 1.4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-gate" viewBox="0 0 24 24"><rect x="3" y="9" width="5" height="12" rx="1"/><path d="M8 12.5l13-3M5.5 6V4"/></symbol>
+  <symbol id="i-speaker" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M15.5 9.5a3.5 3.5 0 0 1 0 5M18 7a7 7 0 0 1 0 10"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H16a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h7.5"/></symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9.5 2.5h5"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2.5h7L17 8h3v11H4z"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
+  <symbol id="i-flip" viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.5l2.2 11h10.6L20.5 8H6.6"/><circle cx="9" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 19z"/><path d="M9 11h6M9 14h3"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17v.5"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+  <symbol id="i-bubble" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M5 8h3a2 2 0 1 1 4 0h3v3a2 2 0 1 1 0 4v3h-3a2 2 0 1 0-4 0H5v-3a2 2 0 1 0 0-4z"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4.5a3 3 0 0 0 3.5 4M16 6h3.5a3 3 0 0 1-3.5 4M12 13v4M9 21h6M10 17h4v4h-4z"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12h18"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9.5h4M17 9.5h4M3 14.5h4M17 14.5h4"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M12 8c-1.5-3-5-3.5-5-1s3 1 5 1c2 0 5 1.5 5-1s-3.5-2-5 1"/></symbol>
+  <symbol id="i-infinity" viewBox="0 0 24 24"><path d="M7.5 15.5a3.5 3.5 0 1 1 0-7c3 0 6 7 9 7a3.5 3.5 0 1 0 0-7c-3 0-6 7-9 7"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+  <symbol id="i-steer" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2"/><path d="M3.8 10.5c4 1 12.4 1 16.4 0M12 14v6.5"/></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M3 14l7-2V6a2 2 0 0 1 4 0v6l7 2v2l-7-1.5V18l2 1.5V21l-4-1-4 1v-1.5l2-1.5v-3.5L3 16z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23"/><path d="M8 7h8"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+</svg>
+
+<div class="progress" aria-hidden="true"><i id="prog"></i></div>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#hero" aria-label="Турецкий за рулём, в начало">
+      <svg viewBox="0 0 7 6" shape-rendering="crispEdges" aria-hidden="true"><g fill="#FF79D8"><rect x="1" y="0" width="2" height="1"/><rect x="4" y="0" width="2" height="1"/><rect x="0" y="1" width="7" height="2"/><rect x="1" y="3" width="5" height="1"/><rect x="2" y="4" width="3" height="1"/><rect x="3" y="5" width="1" height="1"/></g></svg>
+      <span>Türkçe</span><span class="bt2">&nbsp;за рулём</span>
+    </a>
+    <nav class="pills" aria-label="Быстрые ссылки">
+      <a href="#s3">Стойка</a><a href="#s7">Знаки</a><a href="#s8">Заправка</a><a href="#s9">Полиция</a>
+    </nav>
+    <span class="tpill" title="Сколько ты уже на этой странице"><svg class="ic"><use href="#i-timer"/></svg><span class="lbl">в пути</span> <b data-timer>00:00</b></span>
+    <button class="routebtn" id="routeOpen" aria-haspopup="dialog" aria-controls="sheet">Маршрут <span class="badge">12</span></button>
+    <a class="btn orange sm topcta" href="#ad">Платформа</a>
+    
+  </div>
+</header>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Маршрут по гайду">
+  <div class="bd" data-close></div>
+  <div class="pn">
+    <div class="ph"><h3>Маршрут</h3><button class="xbtn" data-close aria-label="Закрыть"><svg class="ic"><use href="#i-x"/></svg></button></div>
+    <ol id="sheetList"></ol>
+  </div>
+</div>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero" data-title="Старт">
+  <div class="wrap split">
+    <div>
+      <h1 class="hero-h" id="heroH">
+        <span class="w">Взять</span> <i class="w dot bg-pink" aria-hidden="true"><svg class="ic" style="color:#1d1d1d"><use href="#i-key"/></svg></i> <span class="w c-yellow">машину,</span>
+        <span class="w">заправиться</span> <i class="w dot bg-green" aria-hidden="true"><svg class="ic" style="color:#1d1d1d"><use href="#i-fuel"/></svg></i> <span class="w">и</span> <span class="w c-pink">поговорить</span>
+        <span class="w">с&nbsp;полицейским</span> <i class="w dot bg-blue" aria-hidden="true"><svg class="ic"><use href="#i-siren"/></svg></i> <span class="w">по-турецки</span>
+      </h1>
+      <p class="lead">Пять конструкций и сорок слов. Без них ты на стойке проката киваешь. С ними задаёшь вопросы.</p>
+      <div class="btnrow">
+        <a class="btn pink" href="#story">Поехали <svg class="ic"><use href="#i-right"/></svg></a>
+        <a class="btn ghost" href="#test">Сразу к тесту</a>
+      </div>
+      <div class="meta">
+        <div>≈ 15 мин<small>чтение и практика</small></div>
+        <div>12<small>остановок</small></div>
+        <div>10<small>упражнений</small></div>
+      </div>
+    </div>
+    <div class="stage bg-green grain" id="stage" aria-label="Иллюстрация: пиксельная машина на дороге и турецкие слова">
+      <button class="tag" style="left:6%;top:9%;transform:rotate(-8deg)" data-say="kasko">kasko <span class="o bg-pink"><svg class="ic"><use href="#i-shield"/></svg></span></button>
+      <button class="tag outline" style="right:5%;top:18%;transform:rotate(9deg)" data-say="depozito">depozito <span class="o bg-yellow"><svg class="ic"><use href="#i-card"/></svg></span></button>
+      <button class="tag" style="left:12%;top:36%;transform:rotate(5deg)" data-say="Full, lütfen">Full, lütfen <span class="o bg-orange"><svg class="ic" style="color:#F7EEDF"><use href="#i-fuel"/></svg></span></button>
+      <button class="tag outline" style="right:9%;top:46%;transform:rotate(-6deg)" data-say="dur">DUR <span class="o bg-blue"><svg class="ic" style="color:#F7EEDF"><use href="#i-sign"/></svg></span></button>
+      <span class="pcar" id="pcar" data-pixel="car" aria-hidden="true"></span>
+      <i class="road" aria-hidden="true"></i>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="marq bg-blue grain" aria-hidden="true">
+    <div class="row" id="marq"><span class="c-yellow">kasko</span><span class="sl">/</span><span class="c-pink">muafiyet</span><span class="sl">/</span><span style="color:#9FC750">depozito</span><span class="sl">/</span><span class="c-yellow">ehliyet</span><span class="sl">/</span><span class="c-pink">HGS</span><span class="sl">/</span><span style="color:#9FC750">motorin</span><span class="sl">/</span><span class="c-yellow">kasko</span><span class="sl">/</span><span class="c-pink">muafiyet</span><span class="sl">/</span><span style="color:#9FC750">depozito</span><span class="sl">/</span><span class="c-yellow">ehliyet</span><span class="sl">/</span><span class="c-pink">HGS</span><span class="sl">/</span><span style="color:#9FC750">motorin</span><span class="sl">/</span></div>
+  </div>
+</div>
+
+<!-- ============ STORY ============ -->
+<section class="sec" id="story" data-title="История">
+  <div class="wrap">
+    <span class="secnum">00</span>
+    <h2 class="h2">Каска, которая <span class="c-pink">не спасла</span></h2>
+    <div class="stack">
+      <article class="scard bg-blue grain" style="--i:0">
+        <span class="num">/01</span><span class="pix" data-pixel="car" aria-hidden="true"></span>
+        <p>Подруга взяла машину в Анталье. На стойке парень. Улыбается. Говорит, <b>kasko var</b>. Каско есть.</p>
+        <p>Подруга говорит, супер. Kasko звучит надёжно. Как каска.</p>
+      </article>
+      <article class="scard bg-yellow grain" style="--i:1">
+        <span class="num">/02</span><span class="pix" data-pixel="card" aria-hidden="true"></span>
+        <p>Парень говорит, <b>depozito</b>. Подруга даёт карту. С карты блокируют сумму. Парень говорит, <b>muafiyet</b>.</p>
+        <p>Подруга кивает. Что такое muafiyet, она не знает. Но кивает уверенно.</p>
+      </article>
+      <article class="scard bg-orange grain" style="--i:2">
+        <span class="num">/03</span><span class="pix" data-pixel="cone" aria-hidden="true"></span>
+        <p>Через неделю возвращает машину. Парень обходит машину. Находит царапину на бампере. Говорит, <b>hasar</b>.</p>
+        <p>Подруга говорит, это не я. Парень говорит, в акте царапины нет. Подруга думает, ну всё. Приехали.</p>
+      </article>
+      <article class="scard bg-pink grain" style="--i:3">
+        <span class="num">/04</span><span class="pix" data-pixel="camera" aria-hidden="true"></span>
+        <p>Каско была. Франшиза тоже была. Muafiyet это часть ущерба, которую платишь ты. Её и списали с залога.</p>
+        <p>Царапину подруга не делала. Царапина была до неё. Просто в акте её никто не отметил.</p>
+        <p class="ps">P.S. Фоткайте машину со всех сторон, пока не сели. И читайте строку muafiyet, ну.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTRO / ROUTE ============ -->
+<section class="sec" id="intro" data-title="Что это и зачем">
+  <div class="wrap">
+    <span class="secnum">01</span>
+    <h2 class="h2">Что это <span class="c-yellow">вообще</span> такое</h2>
+    <div class="split txt">
+      <div>
+        <p class="lead">Это не урок про весь турецкий. Это набор для одной ситуации: ты берёшь машину и едешь по чужой стране.</p>
+        <p>Стойка проката. Договор. Щиты на дороге. Заправка. Полицейский на трассе. Пять мест, где турецкий нужен прямо сейчас, а не когда-нибудь.</p>
+      </div>
+      <div>
+        <p><b>Зачем, если есть английский?</b> На стойке в аэропорту по-английски поймут. На заправке в горах уже не факт. А договор всё равно на турецком.</p>
+        <p>Слова дам по ситуациям. Грамматику дам только ту, что торчит из этих слов: просьба на стойке, слово-паровоз в договоре, запрет на щите, окончания на заправке, порядок слов с полицейским.</p>
+      </div>
+    </div>
+    <div class="legend" aria-label="Цвета в примерах">
+      <span><i style="background:var(--yellow)"></i>корень</span><span><i style="background:var(--pink)"></i>окончание</span><span><i style="background:var(--green)"></i>второе окончание</span><span><i style="background:var(--orange)"></i>вопрос</span><span><i style="background:var(--mut)"></i>связка</span>
+    </div>
+    <nav class="route" id="route" aria-label="Маршрут гайда">
+      <a class="rc bg-blue grain" href="#s1"><span class="num">/01</span><div><b>Права</b><small>шесть месяцев и ни днём больше</small></div></a>
+      <a class="rc bg-pink grain" href="#s2"><span class="num">/02</span><div><b>Договор</b><small>kasko, muafiyet, depozito</small></div></a>
+      <a class="rc bg-yellow grain" href="#s3"><span class="num">/03</span><div><b>Стойка</b><small>одно окончание на все просьбы</small></div></a>
+      <a class="rc bg-green grain" href="#s4"><span class="num">/04</span><div><b>Слово-паровоз</b><small>kira sözleşmesi и буква ğ</small></div></a>
+      <a class="rc bg-beige grain" href="#s5"><span class="num">/05</span><div><b>Осмотр</b><small>фото до, а не спор после</small></div></a>
+      <a class="rc bg-orange grain" href="#s6"><span class="num">/06</span><div><b>Платные дороги</b><small>HGS пикает за тебя</small></div></a>
+      <a class="rc bg-blue grain" href="#s7"><span class="num">/07</span><div><b>Знаки</b><small>турецкий язык запретов</small></div></a>
+      <a class="rc bg-yellow grain" href="#s8"><span class="num">/08</span><div><b>Заправка</b><small>-lı, -lık и ложные друзья</small></div></a>
+      <a class="rc bg-pink grain" href="#s9"><span class="num">/09</span><div><b>Полиция и 112</b><small>глагол в конце</small></div></a>
+      <a class="rc out" href="#oshibki"><span class="num">/10</span><div><b>Ошибки</b><small>где спотыкаются русскоязычные</small></div></a>
+      <a class="rc out" href="#iskl"><span class="num">/11</span><div><b>Исключения и итог</b><small>шпаргалка в одну страницу</small></div></a>
+      <a class="rc out" href="#test"><span class="num">/12</span><div><b>Тест</b><small>10 заданий с разбором</small></div></a>
+    </nav>
+  </div>
+</section>
+
+<!-- ============ S1 PRAVA ============ -->
+<section class="sec" id="s1" data-title="Права">
+  <div class="wrap">
+    <div class="shead"><div><span class="secnum">/01</span>
+    <h2 class="h2">Права: <span class="c-yellow">шесть месяцев</span> и ни днём больше</h2></div><div class="vis bg-blue grain" aria-label="Иллюстрация к разделу"><button class="tag t1" data-say="ehliyet">ehliyet <span class="o bg-yellow"><svg class="ic"><use href="#i-doc"/></svg></span></button><button class="tag t2" data-say="giriş tarihi">giriş tarihi <span class="o bg-pink"><svg class="ic"><use href="#i-plane"/></svg></span></button><button class="tag t3" data-say="6 ay">6 ay <span class="o bg-green"><svg class="ic"><use href="#i-timer"/></svg></span></button><span class="pix " data-pixel="idcard" aria-hidden="true"></span></div></div>
+    <div class="txt">
+      <p class="lead">Правило простое. Иностранец водит по своим правам максимум шесть месяцев. Считаешь не от аренды. Считаешь от въезда в страну.</p>
+      <div class="formula"><span lang="tr">giriş tarihi</span><span class="eq">+</span><span lang="tr">6 ay</span><span class="eq">=</span><span>дальше только турецкие права</span></div>
+    </div>
+    <div class="tline card" id="tline">
+      <div class="track" id="track">
+        <i class="rail"></i><i class="fill" id="tfill"></i>
+        <span class="tk" style="left:0%"><i>въезд</i></span>
+        <span class="tk" style="left:16.66%"><i>1</i></span>
+        <span class="tk" style="left:33.33%"><i>2</i></span>
+        <span class="tk" style="left:50%"><i>3</i></span>
+        <span class="tk" style="left:66.66%"><i>4</i></span>
+        <span class="tk" style="left:83.33%"><i>5</i></span>
+        <span class="tk" style="left:100%"><i>6 ay</i></span>
+        <span class="car" id="tcar" aria-hidden="true"><svg class="ic"><use href="#i-car"/></svg></span>
+      </div>
+      <div class="tlend">
+        <div class="bg-beige"><span lang="tr">yabancı ehliyet</span><small>иностранные права</small></div>
+        <svg class="ic"><use href="#i-right"/></svg>
+        <div class="bg-yellow" id="tlres"><span lang="tr">Türk ehliyeti</span><small>обмен в nüfus müdürlüğü</small></div>
+      </div>
+    </div>
+    <div class="split txt" style="margin-top:22px">
+      <div>
+        <p><b>Где это написано.</b> Статья 88 положения о дорожном движении, <span lang="tr">Karayolları Trafik Yönetmeliği</span>. Закон о дорожном движении № 2918 в статье 39 отсылает к нему. Срок нарушен: административный штраф. Каждый раз.</p>
+        <p><b>Шесть месяцев прошли, а ездить надо.</b> Права меняют на турецкие. Заявление подают в <span lang="tr">nüfus müdürlüğü</span>, управление по делам населения.</p>
+      </div>
+      <div>
+        <p><b>Главная подстава.</b> В тексте есть оговорка про международные соглашения. Для отдельных стран условия бывают другими. Отдельной строки про российские права там нет. Свою страну проверяй отдельно: на сайте NVİ и у компании проката.</p>
+        <p><b>Международные права.</b> Статья 88 про них молчит. Значит, решает прокат. Ищи на сайте компании три фразы ниже. Ответ непонятен: спроси письменно. Письмо потом покажешь на стойке.</p>
+      </div>
+    </div>
+    <div class="vgrid" style="margin-top:8px">
+      <div class="vc"><p class="tr" lang="tr">yaş sınırı</p><span class="tl">яш сыныры</span><span class="ru">возрастной порог</span><button class="say" data-say="yaş sınırı" aria-label="Озвучить: yaş sınırı"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+      <div class="vc"><p class="tr" lang="tr">ehliyet süresi</p><span class="tl">эхлийет сюреси</span><span class="ru">стаж, сколько лет у тебя права</span><button class="say" data-say="ehliyet süresi" aria-label="Озвучить: ehliyet süresi"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+      <div class="vc"><p class="tr" lang="tr">gerekli belgeler</p><span class="tl">герекли бельгелер</span><span class="ru">нужные документы</span><button class="say" data-say="gerekli belgeler" aria-label="Озвучить: gerekli belgeler"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+    </div>
+    <div class="card" style="margin-top:12px">
+      <div class="ex"><button class="say" data-say="Yabancı ehliyetle araç kiralayabilir miyim?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr">Yabancı ehliyet<span class="a">le</span> araç <span class="r">kirala</span><span class="bf">y</span><span class="a">abil</span><span class="a2">ir</span> <span class="q">miyim</span>?</p><p class="ru">Могу я арендовать машину по иностранным правам? (Письмом. Чтобы потом было чем помахать на стойке.)</p></div></div>
+    </div>
+    <h3 class="h3">Слова про права</h3>
+    <div class="vgrid">
+      <div class="vc"><p class="tr" lang="tr">ehliyet</p><span class="tl">эхлийет</span><span class="ru">водительские права</span><button class="say" data-say="ehliyet" aria-label="Озвучить: ehliyet"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+      <div class="vc"><p class="tr" lang="tr">sürücü belgesi</p><span class="tl">сюрюджю бельгеси</span><span class="ru">водительское удостоверение, так в бумагах</span><button class="say" data-say="sürücü belgesi" aria-label="Озвучить: sürücü belgesi"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+      <div class="vc"><p class="tr" lang="tr">uluslararası sürücü belgesi</p><span class="tl">улусларарасы сюрюджю бельгеси</span><span class="ru">международное удостоверение</span><button class="say" data-say="uluslararası sürücü belgesi" aria-label="Озвучить: uluslararası sürücü belgesi"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+      <div class="vc"><p class="tr" lang="tr">giriş tarihi</p><span class="tl">гириш тарихи</span><span class="ru">дата въезда</span><button class="say" data-say="giriş tarihi" aria-label="Озвучить: giriş tarihi"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+      <div class="vc"><p class="tr" lang="tr">geçerlilik süresi</p><span class="tl">гечерлилик сюреси</span><span class="ru">срок действия</span><button class="say" data-say="geçerlilik süresi" aria-label="Озвучить: geçerlilik süresi"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+      <div class="vc"><p class="tr" lang="tr">idari para cezası</p><span class="tl">идари пара джезасы</span><span class="ru">административный штраф</span><button class="say" data-say="idari para cezası" aria-label="Озвучить: idari para cezası"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+    </div>
+    <div class="mini" data-mini='{"q":"Въезд в Турцию 1 марта, машина взята 1 мая. До какого числа можно ездить по своим правам?","o":["До 1 ноября","До 1 сентября","Пока не кончится аренда"],"a":1,"why":"Срок считают от <b>giriş tarihi</b>, даты въезда. 1 марта плюс шесть месяцев это 1 сентября. Дата аренды тут вообще ни при чём."}'></div>
+    <p class="note"><span class="notetag">&lt;not&gt;</span> Правила даны по официальному тексту положения на ноябрь 2026. Перед поездкой сверь их у компании проката и на сайте NVİ. Это гайд по словам и порядку действий, а не юридическая консультация. <span class="notetag">&lt;/not&gt;</span></p>
+  </div>
+</section>
+
+<!-- ============ S2 DOGOVOR ============ -->
+<section class="sec" id="s2" data-title="Договор">
+  <div class="wrap">
+    <div class="shead"><div><span class="secnum">/02</span>
+    <h2 class="h2">Договор: где спрятана <span class="c-orange">твоя сдача</span></h2></div><div class="vis bg-pink grain" aria-label="Иллюстрация к разделу"><button class="tag t1" data-say="kasko">kasko <span class="o bg-blue"><svg class="ic"><use href="#i-shield"/></svg></span></button><button class="tag t2" data-say="muafiyet">muafiyet <span class="o bg-orange"><svg class="ic"><use href="#i-alert"/></svg></span></button><button class="tag t3" data-say="depozito">depozito <span class="o bg-yellow"><svg class="ic"><use href="#i-card"/></svg></span></button><span class="pix " data-pixel="doc" aria-hidden="true"></span></div></div>
+    <div class="split txt">
+      <p class="lead">Договор аренды по-турецки <b lang="tr">kira sözleşmesi</b>. Рядом часто английский перевод. Но глаза нужны на три строки: страховка, залог, кто платит за повреждения.</p>
+      <p>Знакомься. Четыре персонажа договора. Переверни каждого и посмотри, кто он на самом деле.</p>
+    </div>
+    <div class="flips">
+      <button class="flip" aria-pressed="false"><span class="in"><span class="face front bg-pink grain"><span class="tr" lang="tr">kasko</span><span class="ru" style="color:inherit;opacity:.75">думаешь: каска на голову?</span><span class="pc hint"><svg class="ic"><use href="#i-flip"/></svg>переверни</span></span><span class="face back card"><span class="tr c-pink" lang="tr">kasko</span><span class="pc">Страховка самой машины. Телохранитель машины. Работает, но не бесплатно: рядом всегда стоит muafiyet.</span></span></span></button>
+      <button class="flip" aria-pressed="false"><span class="in"><span class="face front bg-blue grain"><span class="tr" lang="tr">zorunlu trafik sigortası</span><span class="ru" style="color:inherit;opacity:.8">длинно и страшно</span><span class="pc hint"><svg class="ic"><use href="#i-flip"/></svg>переверни</span></span><span class="face back card"><span class="tr c-blue" lang="tr">zorunlu trafik sigortası</span><span class="pc">Обязательная страховка ответственности. Адвокат для чужих: платит другим людям и за их имущество. Твою машину не чинит.</span></span></span></button>
+      <button class="flip" aria-pressed="false"><span class="in"><span class="face front bg-orange grain"><span class="tr" lang="tr">muafiyet</span><span class="ru" style="color:inherit;opacity:.8">звучит как имя</span><span class="pc hint"><svg class="ic"><use href="#i-flip"/></svg>переверни</span></span><span class="face back card"><span class="tr c-orange" lang="tr">muafiyet</span><span class="pc">Франшиза. Часть ущерба, которую платишь ты, даже если каско есть. Вот она, твоя сдача.</span></span></span></button>
+      <button class="flip" aria-pressed="false"><span class="in"><span class="face front bg-yellow grain"><span class="tr" lang="tr">depozito</span><span class="ru" style="color:inherit;opacity:.75">депозит, это понятно?</span><span class="pc hint"><svg class="ic"><use href="#i-flip"/></svg>переверни</span></span><span class="face back card"><span class="tr c-yellow" lang="tr">depozito</span><span class="pc">Залог. Сумму блокируют на карте и возвращают после сдачи машины. Заложник на твоей карте.</span></span></span></button>
+    </div>
+    <div class="formula"><span lang="tr">kasko var</span><span class="eq">≠</span><span>ты ничего не платишь</span><span class="eq"><svg class="ic"><use href="#i-right"/></svg></span><span>смотри строку <b lang="tr">&nbsp;muafiyet</b></span></div>
+    <h3 class="h3">Двенадцать слов, которые надо найти в договоре</h3>
+    <div class="thead" aria-hidden="true"><span></span><span>по-турецки</span><span>читается</span><span>значит</span></div>
+    <div class="tbl" id="ctable">
+      <div class="trow"><button class="say" data-say="kira sözleşmesi" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">kira sözleşmesi</span><span class="tl">кира сёзлешмеси</span><span class="ru">договор аренды</span></div>
+      <div class="trow"><button class="say" data-say="kiracı" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">kiracı</span><span class="tl">кираджы</span><span class="ru">арендатор, это ты</span></div>
+      <div class="trow"><button class="say" data-say="araç" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">araç</span><span class="tl">арач</span><span class="ru">автомобиль, транспортное средство</span></div>
+      <div class="trow"><button class="say" data-say="ruhsat" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">ruhsat</span><span class="tl">рухсат</span><span class="ru">регистрационный документ на машину</span></div>
+      <div class="trow"><button class="say" data-say="kasko" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">kasko</span><span class="tl">каско</span><span class="ru">страхование самой машины</span></div>
+      <div class="trow"><button class="say" data-say="zorunlu trafik sigortası" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">zorunlu trafik sigortası</span><span class="tl">зорунлу трафик сигортасы</span><span class="ru">обязательная страховка ответственности</span></div>
+      <div class="trow"><button class="say" data-say="muafiyet" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">muafiyet</span><span class="tl">муафийет</span><span class="ru">франшиза, твоя часть ущерба</span></div>
+      <div class="trow"><button class="say" data-say="depozito" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">depozito</span><span class="tl">депозито</span><span class="ru">залог</span></div>
+      <div class="trow"><button class="say" data-say="ek sürücü" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">ek sürücü</span><span class="tl">эк сюрюджю</span><span class="ru">дополнительный водитель</span></div>
+      <div class="trow"><button class="say" data-say="kilometre sınırı" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">kilometre sınırı</span><span class="tl">километре сыныры</span><span class="ru">лимит пробега</span></div>
+      <div class="trow"><button class="say" data-say="hasar" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">hasar</span><span class="tl">хасар</span><span class="ru">повреждение</span></div>
+      <div class="trow"><button class="say" data-say="teslim ve iade" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">teslim ve iade</span><span class="tl">теслим ве иаде</span><span class="ru">получение и возврат машины</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S3 STOYKA ============ -->
+<section class="sec" id="s3" data-title="Стойка">
+  <div class="wrap">
+    <div class="shead"><div><span class="secnum">/03</span>
+    <h2 class="h2">Стойка: одно окончание <span class="c-green">на все просьбы</span></h2></div><div class="vis bg-yellow grain" aria-label="Иллюстрация к разделу"><button class="tag t1" data-say="Ne kadar?">Ne kadar? <span class="o bg-pink"><svg class="ic"><use href="#i-bubble"/></svg></span></button><button class="tag t2" data-say="Fiş, lütfen">Fiş, lütfen <span class="o bg-green"><svg class="ic"><use href="#i-doc"/></svg></span></button><button class="tag t3" data-say="Tamam">Tamam <span class="o bg-blue"><svg class="ic"><use href="#i-card"/></svg></span></button><span class="pix w" data-pixel="key" aria-hidden="true"></span></div></div>
+    <div class="split txt">
+      <p class="lead">На стойке ты всё время что-то просишь. Добавить водителя. Оплатить картой. Взять чек. У турка на это одна конструкция: <b lang="tr">-abilir miyim?</b> Можно я…?</p>
+      <p>Это не фраза. Это конструктор. Корень, связка, "мочь", время, вопрос, "я". Шесть кубиков. Собираются всегда в одном порядке. Смотри, как прилетают.</p>
+    </div>
+    <div class="builder card" id="builder">
+      <div class="vsw" role="group" aria-label="Выбери глагол">
+        <button aria-pressed="true" data-v="kirala">kirala · арендовать</button>
+        <button aria-pressed="false" data-v="ekle">ekle · добавить</button>
+        <button aria-pressed="false" data-v="al">al · взять</button>
+        <button aria-pressed="false" data-v="öde">öde · оплатить</button>
+      </div>
+      <div class="blocks" id="blocks" lang="tr"></div>
+      <div class="harm" id="harm"><span>Последняя гласная корня выбирает:</span><span class="opt" data-o="abil">abil</span><span class="opt" data-o="ebil">ebil</span></div>
+      <div class="result"><button class="say" id="bsay" data-say="Kiralayabilir miyim?" aria-label="Озвучить результат"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr" id="bres">Kiralayabilir miyim?</p><p class="ru" id="bru">Можно мне арендовать?</p></div></div>
+    </div>
+    <div class="formula"><span>a, ı, o, u</span><span class="eq"><svg class="ic"><use href="#i-right"/></svg></span><span lang="tr">abil</span><span>e, i, ö, ü</span><span class="eq"><svg class="ic"><use href="#i-right"/></svg></span><span lang="tr">ebil</span><span>корень на гласную</span><span class="eq"><svg class="ic"><use href="#i-right"/></svg></span><span>вставь <b lang="tr">&nbsp;y</b></span></div>
+    <p class="mut">Вопросительное <b lang="tr">mi</b> пишется отдельно. Всегда. Даже если очень хочется слепить.</p>
+    <h3 class="h3">Восемь вопросов для стойки</h3>
+    <div class="card">
+      <div class="ex"><button class="say" data-say="Ek sürücü ekleyebilir miyim?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr">Ek sürücü <span class="r">ekle</span><span class="bf">y</span><span class="a">ebil</span><span class="a2">ir</span> <span class="q">miyim</span>?</p><p class="ru">Можно добавить водителя? (Второй водитель это не роскошь. Это когда первый спит.)</p></div></div>
+      <div class="ex"><button class="say" data-say="Kartla ödeyebilir miyim?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr">Kart<span class="a">la</span> <span class="r">öde</span><span class="bf">y</span><span class="a">ebil</span><span class="a2">ir</span> <span class="q">miyim</span>?</p><p class="ru">Можно оплатить картой?</p></div></div>
+      <div class="ex"><button class="say" data-say="Fiş alabilir miyim?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr">Fiş <span class="r">al</span><span class="a">abil</span><span class="a2">ir</span> <span class="q">miyim</span>?</p><p class="ru">Можно чек? (al кончается на согласную, связка не нужна)</p></div></div>
+      <div class="ex"><button class="say" data-say="Muafiyet ne kadar?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr">Muafiyet ne kadar?</p><p class="ru">Какая франшиза? (Главный вопрос дня.)</p></div></div>
+      <div class="ex"><button class="say" data-say="Depozito ne zaman iade edilir?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr">Depozito ne zaman iade edilir?</p><p class="ru">Когда вернут залог?</p></div></div>
+      <div class="ex"><button class="say" data-say="Cam, far ve lastik sigortaya dahil mi?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr">Cam, far ve lastik sigortaya dahil <span class="q">mi</span>?</p><p class="ru">Стекло, фары и шины входят в страховку?</p></div></div>
+      <div class="ex"><button class="say" data-say="Kilometre sınırı var mı?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr">Kilometre sınırı var <span class="q">mı</span>?</p><p class="ru">Есть лимит пробега?</p></div></div>
+      <div class="ex"><button class="say" data-say="Yakıt politikası nedir?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr">Yakıt politikası nedir?</p><p class="ru">Какие правила по топливу? (Сдать полным или каким взял.)</p></div></div>
+    </div>
+    <div class="mini" data-mini='{"q":"Как спросить: можно добавить водителя?","o":["Ek sürücü ekleabilir miyim?","Ek sürücü ekleyebilir miyim?","Ek sürücü ekleyebilirmiyim?"],"a":1,"why":"<b>ekle</b> кончается на гласную, значит нужна связка <b>y</b>. Последняя гласная e, значит <b>ebil</b>. А <b>miyim</b> пишется отдельно. Вместе на письме это ошибка."}'></div>
+  </div>
+</section>
+
+<!-- ============ S4 PAROVOZ ============ -->
+<section class="sec" id="s4" data-title="Слово-паровоз">
+  <div class="wrap">
+    <div class="shead"><div><span class="secnum">/04</span>
+    <h2 class="h2">Слово-паровоз: <span class="c-blue">kira sözleşmesi</span></h2></div><div class="vis bg-green grain" aria-label="Иллюстрация к разделу"><button class="tag t1" data-say="kira sözleşmesi">kira sözleşmesi <span class="o bg-pink"><svg class="ic"><use href="#i-doc"/></svg></span></button><button class="tag t2" data-say="yakıt kapağı">yakıt kapağı <span class="o bg-orange"><svg class="ic"><use href="#i-fuel"/></svg></span></button><button class="tag t3" data-say="trafik cezası">trafik cezası <span class="o bg-yellow"><svg class="ic"><use href="#i-alert"/></svg></span></button><span class="pix w" data-pixel="train" aria-hidden="true"></span></div></div>
+    <div class="split txt">
+      <p class="lead">Два существительных подряд. Первое как вагон: стоит голое. Второе как паровоз: тащит окончание <b lang="tr">-ı, -i, -u, -ü</b>. Кончается на гласную: <b lang="tr">-sı, -si, -su, -sü</b>.</p>
+      <p><span lang="tr">kira</span> аренда, <span lang="tr">sözleşme</span> договор. Вместе <b lang="tr">kira sözleşmesi</b>. Дословно: аренда договор-её. По-нашему: договор аренды. Половина договора собрана из таких паровозов.</p>
+    </div>
+    <div class="builder card" id="izafet">
+      <div class="vsw" role="group" aria-label="Выбери слово" id="izsw"></div>
+      <div class="blocks" id="izblocks" lang="tr"></div>
+      <div class="result"><button class="say" id="izsay" data-say="kira sözleşmesi" aria-label="Озвучить результат"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr" id="izres">kira sözleşmesi</p><p class="ru" id="izru">договор аренды</p></div></div>
+      <p class="note" id="iznote" style="margin-bottom:0"></p>
+    </div>
+    <div class="grid2 txt">
+      <div class="card hov">
+        <h3 class="h3" style="margin-top:0">Главная подстава: k → ğ</h3>
+        <p>Многосложное слово на <b lang="tr">k</b>. Прилетает гласная. И <b lang="tr">k</b> становится <b lang="tr">ğ</b>. <span lang="tr">kapak</span> → <span lang="tr">kapağı</span>. Буква ğ почти не читается. Она просто тянет гласную: "капаы".</p>
+        <p style="margin:0">Тот же фокус с <b lang="tr">ç</b>: <span lang="tr">araç</span> → <span lang="tr">aracı</span>. <span lang="tr">Aracı teslim aldım</span>, я забрал машину.</p>
+      </div>
+      <div class="card hov">
+        <h3 class="h3" style="margin-top:0">Где это живёт в поездке</h3>
+        <p style="margin:0"><span lang="tr">kira sözleşmesi</span> договор аренды. <span lang="tr">yakıt kapağı</span> лючок бензобака. <span lang="tr">araç ruhsatı</span> документы на машину. <span lang="tr">trafik cezası</span> штраф. <span lang="tr">HGS bakiyesi</span> баланс HGS. Видишь два слова и окончание на втором? Это паровоз. Не ищи в словаре второе слово целиком.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="wrap bandwrap"><div class="marq bg-orange rev grain" aria-hidden="true"><div class="row" lang="tr"><span style="color:#FFD569">DUR</span><span class="sl">/</span><span style="color:#F7EEDF">YAVAŞ</span><span class="sl">/</span><span style="color:#1d1d1d">GİRİLMEZ</span><span class="sl">/</span><span style="color:#FFD569">YOL VER</span><span class="sl">/</span><span style="color:#F7EEDF">DİKKAT</span><span class="sl">/</span><span style="color:#1d1d1d">KAVŞAK</span><span class="sl">/</span><span style="color:#FFD569">DUR</span><span class="sl">/</span><span style="color:#F7EEDF">YAVAŞ</span><span class="sl">/</span><span style="color:#1d1d1d">GİRİLMEZ</span><span class="sl">/</span><span style="color:#FFD569">YOL VER</span><span class="sl">/</span><span style="color:#F7EEDF">DİKKAT</span><span class="sl">/</span><span style="color:#1d1d1d">KAVŞAK</span><span class="sl">/</span></div></div></div>
+<!-- ============ S5 OSMOTR ============ -->
+<section class="sec" id="s5" data-title="Осмотр">
+  <div class="wrap">
+    <div class="shead"><div><span class="secnum">/05</span>
+    <h2 class="h2">Осмотр: <span class="c-pink">фото до,</span> а не спор после</h2></div><div class="vis bg-beige grain" aria-label="Иллюстрация к разделу"><button class="tag t1" data-say="çizik">çizik <span class="o bg-orange"><svg class="ic"><use href="#i-alert"/></svg></span></button><button class="tag t2" data-say="göçük">göçük <span class="o bg-blue"><svg class="ic"><use href="#i-car"/></svg></span></button><button class="tag t3" data-say="stepne">stepne <span class="o bg-pink"><svg class="ic"><use href="#i-steer"/></svg></span></button><span class="pix " data-pixel="camera" aria-hidden="true"></span></div></div>
+    <p class="lead">Самое важное действие на стойке. Не подпись. Осмотр. Нажимай на точки и запоминай, как это называется.</p>
+    <div class="insp">
+      <div class="carbox bg-beige grain">
+        <svg viewBox="0 0 200 360" role="img" aria-label="Машина сверху, точки осмотра">
+          <rect x="28" y="62" width="16" height="50" rx="6" fill="#1d1d1d"/><rect x="156" y="62" width="16" height="50" rx="6" fill="#1d1d1d"/>
+          <rect x="28" y="246" width="16" height="50" rx="6" fill="#1d1d1d"/><rect x="156" y="246" width="16" height="50" rx="6" fill="#1d1d1d"/>
+          <rect x="40" y="18" width="120" height="324" rx="48" fill="#FF79D8"/>
+          <path d="M58 96h84l-10 44H68z" fill="#467AFF"/>
+          <path d="M66 262h68l8 30H58z" fill="#467AFF"/>
+          <rect x="66" y="146" width="68" height="110" rx="14" fill="#ff94e0"/>
+          <rect x="52" y="24" width="22" height="10" rx="4" fill="#FFD569"/><rect x="126" y="24" width="22" height="10" rx="4" fill="#FFD569"/>
+          <rect x="54" y="330" width="20" height="7" rx="3" fill="#F7562C"/><rect x="126" y="330" width="20" height="7" rx="3" fill="#F7562C"/>
+          <rect x="157" y="214" width="8" height="18" rx="3" fill="#1d1d1d"/>
+          <g class="hs" tabindex="0" role="button" data-k="0" aria-label="Бампер, царапина"><circle cx="100" cy="30" r="13"/><text x="100" y="35" text-anchor="middle">1</text></g>
+          <g class="hs" tabindex="0" role="button" data-k="1" aria-label="Дверь, вмятина"><circle cx="50" cy="196" r="13"/><text x="50" y="201" text-anchor="middle">2</text></g>
+          <g class="hs" tabindex="0" role="button" data-k="2" aria-label="Лобовое стекло"><circle cx="100" cy="118" r="13"/><text x="100" y="123" text-anchor="middle">3</text></g>
+          <g class="hs" tabindex="0" role="button" data-k="3" aria-label="Фара"><circle cx="63" cy="52" r="13"/><text x="63" y="57" text-anchor="middle">4</text></g>
+          <g class="hs" tabindex="0" role="button" data-k="4" aria-label="Шина"><circle cx="36" cy="271" r="13"/><text x="36" y="276" text-anchor="middle">5</text></g>
+          <g class="hs" tabindex="0" role="button" data-k="5" aria-label="Багажник, запаска и домкрат"><circle cx="100" cy="312" r="13"/><text x="100" y="317" text-anchor="middle">6</text></g>
+          <g class="hs" tabindex="0" role="button" data-k="6" aria-label="Лючок бензобака"><circle cx="161" cy="196" r="13"/><text x="161" y="201" text-anchor="middle">7</text></g>
+        </svg>
+      </div>
+      <div>
+        <div class="ipanel card" aria-live="polite">
+          <span class="num" id="inum">/1 из 7</span>
+          <div style="display:flex;align-items:center;gap:12px;margin:10px 0 6px"><button class="say" id="isay" data-say="çizik" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><p class="tr" lang="tr" id="itr" style="margin:0">çizik</p></div>
+          <p class="tl" id="itl" style="margin:0 0 6px">чизик</p>
+          <p class="ru" id="iru" style="margin:0">царапина. Каждую в акт. Даже маленькую. Особенно маленькую.</p>
+        </div>
+        <div class="card" style="margin-top:12px">
+          <div class="ex"><button class="say" data-say="Mevcut hasarları işaretler misiniz?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr">Mevcut hasarları <span class="r">işaretle</span><span class="a2">r</span> <span class="q">misiniz</span>?</p><p class="ru">Отметите имеющиеся повреждения? (Вежливая просьба: -r misiniz. Родственница -abilir miyim.)</p></div></div>
+        </div>
+      </div>
+    </div>
+    <h3 class="h3">Чек-лист перед тем, как сесть</h3>
+    <div class="chk" id="chk">
+      <label><input type="checkbox"><span>Фото машины со всех сторон</span></label>
+      <label><input type="checkbox"><span>Фото приборной панели с уровнем топлива</span></label>
+      <label><input type="checkbox"><span>Запаска (<span lang="tr">stepne</span>) и домкрат (<span lang="tr">kriko</span>) на месте</span></label>
+      <label><input type="checkbox"><span>Все царапины и вмятины в акте</span></label>
+      <label><input type="checkbox"><span>Спросить, когда и как вернут залог</span></label>
+    </div>
+    <p class="mut" id="chkmsg" style="margin-top:12px">Отмечено 0 из 5.</p>
+    <p class="txt" style="margin-top:6px">При возврате то же самое. Фото. Подтверждение, что повреждений нет. В договоре возврат с полным баком? Заправься и сохрани чек.</p>
+  </div>
+</section>
+
+<!-- ============ S6 HGS ============ -->
+<section class="sec" id="s6" data-title="Платные дороги">
+  <div class="wrap">
+    <div class="shead"><div><span class="secnum">/06</span>
+    <h2 class="h2">Платные дороги: <span class="c-yellow">HGS</span> пикает за тебя</h2></div><div class="vis bg-orange grain" aria-label="Иллюстрация к разделу"><button class="tag t1" data-say="HGS">HGS <span class="o bg-yellow"><svg class="ic"><use href="#i-gate"/></svg></span></button><button class="tag t2" data-say="gişe">gişe <span class="o bg-green"><svg class="ic"><use href="#i-card"/></svg></span></button><button class="tag t3" data-say="otoyol">otoyol <span class="o bg-pink"><svg class="ic"><use href="#i-route"/></svg></span></button><span class="pix w" data-pixel="gate" aria-hidden="true"></span></div></div>
+    <div class="split txt">
+      <div>
+        <p class="lead">Платные трассы и мосты оплачиваются электронно, через <b>HGS</b>, <span lang="tr">Hızlı Geçiş Sistemi</span>. Система быстрого проезда.</p>
+        <p>Была ещё OGS. С 31 марта 2022 года её нет: по данным Генерального управления автодорог (KGM), плату берут только через HGS.</p>
+      </div>
+      <div>
+        <p>У прокатной машины метка HGS обычно уже стоит. Списывают по договору: с залога, с карты после возврата или фиксированной платой. Как именно, спроси на стойке. Проверь, что метка на месте и целая. Нет метки: проезд могут засчитать как нарушение. Платить будешь ты.</p>
+      </div>
+    </div>
+    <div class="hgs bg-yellow grain" id="hgs" aria-label="Анимация: машина проезжает пункт оплаты">
+      <i class="lane"></i><i class="booth"></i><i class="bar" id="hbar"></i>
+      <span class="hcar" id="hcar" data-pixel="car" aria-hidden="true"></span>
+      <span class="bip" id="hbip">bip!</span>
+      <span class="rec" id="hrec" lang="tr">Geçiş kaydedildi</span>
+    </div>
+    <div class="btnrow" style="margin-bottom:18px"><button class="btn ghost sm" id="hagain"><svg class="ic"><use href="#i-refresh"/></svg>Проехать ещё раз</button><span class="mut" style="font-size:14px"><span lang="tr">Geçiş kaydedildi</span>: проезд записан</span></div>
+    <div class="card">
+      <div class="ex"><button class="say" data-say="HGS nasıl işliyor?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr">HGS nasıl işliyor?</p><p class="ru">Как работает HGS? (Спроси до того, как уедешь, а не когда придёт списание.)</p></div></div>
+    </div>
+    <p class="txt" style="margin-top:16px"><b>Едешь на своей машине с иностранными номерами.</b> Нужен счёт HGS с балансом. Денег не хватило: есть 15 дней оплатить онлайн, дальше штрафы. На выезде через таможню неоплаченный проезд могут не пропустить.</p>
+    <div class="vgrid">
+      <div class="vc"><p class="tr" lang="tr">gişe</p><span class="tl">гише</span><span class="ru">пункт оплаты</span><button class="say" data-say="gişe" aria-label="Озвучить: gişe"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+      <div class="vc"><p class="tr" lang="tr">otoyol</p><span class="tl">отойол</span><span class="ru">платная автомагистраль</span><button class="say" data-say="otoyol" aria-label="Озвучить: otoyol"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+      <div class="vc"><p class="tr" lang="tr">köprü</p><span class="tl">кёпрю</span><span class="ru">мост</span><button class="say" data-say="köprü" aria-label="Озвучить: köprü"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+      <div class="vc"><p class="tr" lang="tr">ücretli geçiş</p><span class="tl">юджретли гечиш</span><span class="ru">платный проезд</span><button class="say" data-say="ücretli geçiş" aria-label="Озвучить: ücretli geçiş"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+      <div class="vc"><p class="tr" lang="tr">geçiş ihlali</p><span class="tl">гечиш ихлали</span><span class="ru">неоплаченный проезд, нарушение</span><button class="say" data-say="geçiş ihlali" aria-label="Озвучить: geçiş ihlali"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+      <div class="vc"><p class="tr" lang="tr">HGS bakiyesi</p><span class="tl">хе ге се бакийеси</span><span class="ru">баланс HGS (тоже паровоз)</span><button class="say" data-say="HGS bakiyesi" aria-label="Озвучить: HGS bakiyesi"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S7 ZNAKI ============ -->
+<section class="sec" id="s7" data-title="Знаки">
+  <div class="wrap">
+    <div class="shead"><div><span class="secnum">/07</span>
+    <h2 class="h2">Знаки: турецкий язык <span class="c-orange">запретов</span></h2></div><div class="vis bg-blue grain" aria-label="Иллюстрация к разделу"><button class="tag t1" data-say="DUR">DUR <span class="o bg-orange"><svg class="ic"><use href="#i-sign"/></svg></span></button><button class="tag t2" data-say="GİRİLMEZ">GİRİLMEZ <span class="o bg-pink"><svg class="ic"><use href="#i-x"/></svg></span></button><button class="tag t3" data-say="YOL VER">YOL VER <span class="o bg-yellow"><svg class="ic"><use href="#i-arrow"/></svg></span></button><span class="pix " data-pixel="stop" aria-hidden="true"></span></div></div>
+    <p class="lead">Форму знака узнаешь и без турецкого. Но на асфальте, на щитах объезда и на табло слова. Капсом. Как будто на тебя орут.</p>
+    <div class="signs" id="signs">
+      <div class="sg"><div class="top2"><svg class="s" viewBox="0 0 80 80"><polygon points="23,4 57,4 76,23 76,57 57,76 23,76 4,57 4,23" fill="#F7562C" stroke="#F7EEDF" stroke-width="3"/><text x="40" y="47" font-size="19" font-weight="800" fill="#F7EEDF" text-anchor="middle" font-family="Manrope,sans-serif">DUR</text></svg><button class="say" data-say="dur" aria-label="Озвучить: DUR"><svg class="ic"><use href="#i-speaker"/></svg></button></div><span class="tr" lang="tr">DUR</span><span class="tl">дур</span><span class="ru">стоп</span></div>
+      <div class="sg"><div class="top2"><svg class="s" viewBox="0 0 80 80"><circle cx="40" cy="40" r="36" fill="#F7562C"/><rect x="15" y="33" width="50" height="14" rx="2" fill="#F7EEDF"/></svg><button class="say" data-say="girilmez" aria-label="Озвучить: GİRİLMEZ"><svg class="ic"><use href="#i-speaker"/></svg></button></div><span class="tr" lang="tr">GİRİLMEZ</span><span class="tl">гирильмез</span><span class="ru">въезд запрещён</span></div>
+      <div class="sg"><div class="top2"><svg class="s" viewBox="0 0 80 80"><polygon points="7,10 73,10 40,70" fill="#F7EEDF" stroke="#F7562C" stroke-width="7" stroke-linejoin="round"/></svg><button class="say" data-say="yol ver" aria-label="Озвучить: YOL VER"><svg class="ic"><use href="#i-speaker"/></svg></button></div><span class="tr" lang="tr">YOL VER</span><span class="tl">йол вер</span><span class="ru">уступи дорогу</span></div>
+      <div class="sg"><div class="top2"><svg class="s" viewBox="0 0 80 80"><circle cx="40" cy="40" r="33" fill="#467AFF" stroke="#F7562C" stroke-width="7"/><line x1="17" y1="17" x2="63" y2="63" stroke="#F7562C" stroke-width="7"/></svg><button class="say" data-say="park yapılmaz" aria-label="Озвучить: PARK YAPILMAZ"><svg class="ic"><use href="#i-speaker"/></svg></button></div><span class="tr" lang="tr">PARK YAPILMAZ</span><span class="tl">парк япылмаз</span><span class="ru">парковка запрещена</span></div>
+      <div class="sg"><div class="top2"><svg class="s" viewBox="0 0 80 80"><circle cx="40" cy="40" r="33" fill="#F7EEDF" stroke="#F7562C" stroke-width="7"/><path d="M48 60V38a6 6 0 0 0-6-6H26" fill="none" stroke="#1d1d1d" stroke-width="6"/><path d="M32 24l-8 8 8 8" fill="none" stroke="#1d1d1d" stroke-width="6" stroke-linejoin="round"/><line x1="17" y1="17" x2="63" y2="63" stroke="#F7562C" stroke-width="6"/></svg><button class="say" data-say="sola dönülmez" aria-label="Озвучить: SOLA DÖNÜLMEZ"><svg class="ic"><use href="#i-speaker"/></svg></button></div><span class="tr" lang="tr">SOLA DÖNÜLMEZ</span><span class="tl">сола дёнюльмез</span><span class="ru">налево не поворачивать</span></div>
+      <div class="sg"><div class="top2"><svg class="s" viewBox="0 0 80 80"><rect x="4" y="18" width="72" height="44" rx="6" fill="#467AFF"/><path d="M14 40h44M48 30l12 10-12 10" fill="none" stroke="#F7EEDF" stroke-width="6" stroke-linejoin="round"/></svg><button class="say" data-say="tek yön" aria-label="Озвучить: TEK YÖN"><svg class="ic"><use href="#i-speaker"/></svg></button></div><span class="tr" lang="tr">TEK YÖN</span><span class="tl">тек ён</span><span class="ru">одностороннее движение</span></div>
+      <div class="sg"><div class="top2"><svg class="s" viewBox="0 0 80 80"><polygon points="40,8 74,70 6,70" fill="#F7EEDF" stroke="#F7562C" stroke-width="6" stroke-linejoin="round"/><rect x="36.5" y="30" width="7" height="22" rx="2" fill="#1d1d1d"/><circle cx="40" cy="59" r="3.8" fill="#1d1d1d"/></svg><button class="say" data-say="dikkat" aria-label="Озвучить: DİKKAT"><svg class="ic"><use href="#i-speaker"/></svg></button></div><span class="tr" lang="tr">DİKKAT</span><span class="tl">диккат</span><span class="ru">внимание</span></div>
+      <div class="sg"><div class="top2"><svg class="s" viewBox="0 0 80 80"><circle cx="40" cy="40" r="33" fill="#F7EEDF" stroke="#F7562C" stroke-width="7"/><text x="40" y="49" font-size="25" font-weight="800" fill="#1d1d1d" text-anchor="middle" font-family="Manrope,sans-serif">50</text></svg><button class="say" data-say="hız sınırı" aria-label="Озвучить: HIZ SINIRI"><svg class="ic"><use href="#i-speaker"/></svg></button></div><span class="tr" lang="tr">HIZ SINIRI</span><span class="tl">хыз сыныры</span><span class="ru">ограничение скорости</span></div>
+      <div class="sg"><div class="top2"><span class="plate" style="background:#1d1d1d;color:#F7EEDF;border:2px solid #F7EEDF">YAVAŞ</span><button class="say" data-say="yavaş" aria-label="Озвучить: YAVAŞ"><svg class="ic"><use href="#i-speaker"/></svg></button></div><span class="tr" lang="tr">YAVAŞ</span><span class="tl">яваш</span><span class="ru">медленно, часто прямо на асфальте</span></div>
+      <div class="sg"><div class="top2"><span class="plate" style="background:#9FC750;color:#1d1d1d">ÇIKIŞ</span><button class="say" data-say="çıkış" aria-label="Озвучить: ÇIKIŞ"><svg class="ic"><use href="#i-speaker"/></svg></button></div><span class="tr" lang="tr">ÇIKIŞ</span><span class="tl">чыкыш</span><span class="ru">выезд, выход</span></div>
+      <div class="sg"><div class="top2"><span class="plate" style="background:#FFD569;color:#1d1d1d">YOL ÇALIŞ­MASI</span><button class="say" data-say="yol çalışması" aria-label="Озвучить: YOL ÇALIŞMASI"><svg class="ic"><use href="#i-speaker"/></svg></button></div><span class="tr" lang="tr">YOL ÇALIŞMASI</span><span class="tl">йол чалышмасы</span><span class="ru">дорожные работы</span></div>
+      <div class="sg"><div class="top2"><span class="plate" style="background:#F7EEDF;color:#1d1d1d">KAVŞAK</span><button class="say" data-say="kavşak" aria-label="Озвучить: KAVŞAK"><svg class="ic"><use href="#i-speaker"/></svg></button></div><span class="tr" lang="tr">KAVŞAK</span><span class="tl">кавшак</span><span class="ru">перекрёсток, пишут заранее</span></div>
+      <div class="sg"><div class="top2"><span class="plate" style="background:#467AFF;color:#F7EEDF">ŞEHİR MERKEZİ</span><button class="say" data-say="şehir merkezi" aria-label="Озвучить: ŞEHİR MERKEZİ"><svg class="ic"><use href="#i-speaker"/></svg></button></div><span class="tr" lang="tr">ŞEHİR MERKEZİ</span><span class="tl">шехир меркези</span><span class="ru">центр города</span></div>
+    </div>
+    <h3 class="h3">Формула запрета: глагол + ıl + maz</h3>
+    <div class="split txt">
+      <p>Половина запретов собрана одинаково. Страдательный залог плюс отрицание. <b lang="tr">GİRİLMEZ</b> дословно: здесь не въезжается. <b lang="tr">PARK YAPILMAZ</b>: здесь не паркуется. Турецкий не запрещает тебе лично. Он запрещает всем сразу.</p>
+      <p>Гласная корня как диспетчер. Смотрит на себя и выбирает окончание из четырёх. Потом второе окончание из двух. Жми на глаголы.</p>
+    </div>
+    <div class="builder card" id="pas">
+      <div class="vsw" role="group" aria-label="Выбери глагол" id="passw"></div>
+      <div class="blocks" id="pasblocks" lang="tr"></div>
+      <div class="harm"><span>Шаг 1, залог:</span><span class="opt" data-p="ıl">ıl</span><span class="opt" data-p="il">il</span><span class="opt" data-p="ul">ul</span><span class="opt" data-p="ül">ül</span></div>
+      <div class="harm"><span>Шаг 2, "не":</span><span class="opt" data-n="maz">maz</span><span class="opt" data-n="mez">mez</span></div>
+      <div class="signbig" id="pasres" lang="tr">GİRİLMEZ</div>
+      <p class="ru" id="pasru" style="margin:10px 0 0">въезд запрещён. Дословно: здесь не въезжают.</p>
+    </div>
+    <div class="formula"><span>i, e</span><span class="eq"><svg class="ic"><use href="#i-right"/></svg></span><span lang="tr">il + mez</span><span>ı, a</span><span class="eq"><svg class="ic"><use href="#i-right"/></svg></span><span lang="tr">ıl + maz</span><span>u, o</span><span class="eq"><svg class="ic"><use href="#i-right"/></svg></span><span lang="tr">ul + maz</span><span>ü, ö</span><span class="eq"><svg class="ic"><use href="#i-right"/></svg></span><span lang="tr">ül + mez</span></div>
+    <div class="grid2 txt">
+      <div class="card hov"><p style="margin:0"><b>Два щита-приказа.</b> <span lang="tr">DUR</span> это голый корень глагола <span lang="tr">durmak</span>, стоять. <span lang="tr">YOL VER</span>: дай дорогу, <span lang="tr">yol</span> дорога + <span lang="tr">ver</span> дай. Повелительное в турецком это просто корень. Вежливость не завезли.</p></div>
+      <div class="card hov"><p style="margin:0"><b>Знаки ходят парами.</b> <span lang="tr">TEK YÖN</span> на въезде в улицу, <span lang="tr">GİRİLMEZ</span> с другого её конца. <span lang="tr">KAVŞAK</span> пишут до перекрёстка. <span lang="tr">Ş</span> читается "ш", <span lang="tr">Ç</span> читается "ч": <span lang="tr">YAVAŞ</span> яваш, <span lang="tr">ÇIKIŞ</span> чыкыш.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S8 ZAPRAVKA ============ -->
+<section class="sec" id="s8" data-title="Заправка">
+  <div class="wrap">
+    <div class="shead"><div><span class="secnum">/08</span>
+    <h2 class="h2">Заправка: <span class="c-green">motorin</span> это не моторное масло</h2></div><div class="vis bg-yellow grain" aria-label="Иллюстрация к разделу"><button class="tag t1" data-say="motorin">motorin <span class="o bg-green"><svg class="ic"><use href="#i-fuel"/></svg></span></button><button class="tag t2" data-say="Full, lütfen">Full, lütfen <span class="o bg-pink"><svg class="ic"><use href="#i-check"/></svg></span></button><button class="tag t3" data-say="fiş">fiş <span class="o bg-blue"><svg class="ic"><use href="#i-doc"/></svg></span></button><span class="pix " data-pixel="pump" aria-hidden="true"></span></div></div>
+    <div class="split txt">
+      <p class="lead">Заправка официально <b lang="tr">akaryakıt istasyonu</b>. В жизни просто <b lang="tr">benzinlik</b>. Часто заправляет сотрудник. Тебе остаётся две вещи: какое топливо и сколько.</p>
+      <p>Самая дорогая ошибка: залить не то. Поэтому до заправки один вопрос на стойке. Или в окно сотруднику.</p>
+    </div>
+    <div class="card">
+      <div class="ex"><button class="say" data-say="Araç benzinli mi, dizel mi?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr">Araç <span class="r">benzin</span><span class="a">li</span> <span class="q">mi</span>, dizel <span class="q">mi</span>?</p><p class="ru">Машина на бензине или на дизеле?</p></div></div>
+      <div class="ex"><button class="say" data-say="Bu araç hangi yakıtı kullanıyor?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr">Bu araç hangi yakıtı kullanıyor?</p><p class="ru">Какое топливо у этой машины?</p></div></div>
+    </div>
+    <h3 class="h3">Ложные друзья у колонки</h3>
+    <div class="flips">
+      <button class="flip" aria-pressed="false"><span class="in"><span class="face front bg-green grain"><span class="tr" lang="tr">motorin</span><span class="ru" style="color:inherit;opacity:.75">моторное масло?</span><span class="pc hint"><svg class="ic"><use href="#i-flip"/></svg>переверни</span></span><span class="face back card"><span class="tr c-green" lang="tr">motorin</span><span class="pc">Дизельное топливо. Масло тут ни при чём. Перепутать с бензином значит встать посреди трассы.</span></span></span></button>
+      <button class="flip" aria-pressed="false"><span class="in"><span class="face front bg-beige grain"><span class="tr" lang="tr">depo</span><span class="ru" style="color:inherit;opacity:.75">склад? депо?</span><span class="pc hint"><svg class="ic"><use href="#i-flip"/></svg>переверни</span></span><span class="face back card"><span class="tr c-yellow" lang="tr">depo</span><span class="pc">Бензобак. <span lang="tr">Depoyu doldurun</span>: залейте бак. Поезда не нужны.</span></span></span></button>
+      <button class="flip" aria-pressed="false"><span class="in"><span class="face front bg-pink grain"><span class="tr" lang="tr">fiş</span><span class="ru" style="color:inherit;opacity:.75">фишка?</span><span class="pc hint"><svg class="ic"><use href="#i-flip"/></svg>переверни</span></span><span class="face back card"><span class="tr c-pink" lang="tr">fiş</span><span class="pc">Чек. При возврате с полным баком он твой адвокат. Бери всегда.</span></span></span></button>
+      <button class="flip" aria-pressed="false"><span class="in"><span class="face front bg-blue grain"><span class="tr" lang="tr">kurşunsuz 95</span><span class="ru" style="color:inherit;opacity:.8">курсы чего?</span><span class="pc hint"><svg class="ic"><use href="#i-flip"/></svg>переверни</span></span><span class="face back card"><span class="tr c-blue" lang="tr">kurşunsuz 95</span><span class="pc">Неэтилированный 95, обычный бензин на колонке. <span lang="tr">kurşun</span> свинец, <span lang="tr">-suz</span> без.</span></span></span></button>
+    </div>
+    <div class="vgrid" style="margin-top:12px">
+      <div class="vc"><p class="tr" lang="tr">benzin</p><span class="tl">бензин</span><span class="ru">бензин</span><button class="say" data-say="benzin" aria-label="Озвучить: benzin"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+      <div class="vc"><p class="tr" lang="tr">LPG</p><span class="tl">ле пе ге</span><span class="ru">газ для машины</span><button class="say" data-say="LPG" aria-label="Озвучить: LPG"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+      <div class="vc"><p class="tr" lang="tr">pompa</p><span class="tl">помпа</span><span class="ru">колонка</span><button class="say" data-say="pompa" aria-label="Озвучить: pompa"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+    </div>
+    <h3 class="h3">-lı: "с чем". -lık: "на сколько"</h3>
+    <div class="split txt">
+      <p><b lang="tr">-lı</b> приклеивает "с чем-то". <span lang="tr">benzin</span> + <span lang="tr">li</span> = <span lang="tr">benzinli</span>, на бензине. <span lang="tr">kasko</span> + <span lang="tr">lu</span> = <span lang="tr">kaskolu</span>, с каско. <span lang="tr">yara</span> рана + <span lang="tr">lı</span> = <span lang="tr">yaralı</span>, пострадавший. Дословно "с раной". Жёстко, но точно.</p>
+      <p><b lang="tr">-lık</b> отвечает "на сколько" и "для чего". <span lang="tr">elli lira</span> + <span lang="tr">lık</span> = <span lang="tr">elli liralık</span>, на пятьдесят лир. <span lang="tr">benzin</span> + <span lang="tr">lik</span> = <span lang="tr">benzinlik</span>, место для бензина. То есть заправка. <b>benzinli это машина. benzinlik это заправка.</b> Одна буква, и ты уже не едешь, а стоишь у колонки.</p>
+    </div>
+    <div class="builder card" id="li">
+      <div class="vsw" role="group" aria-label="Выбери слово" id="lisw"></div>
+      <div class="blocks" id="liblocks" lang="tr"></div>
+      <div class="harm"><span>Гласная корня выбирает:</span><span class="opt" data-l="lı">lı</span><span class="opt" data-l="li">li</span><span class="opt" data-l="lu">lu</span><span class="opt" data-l="lü">lü</span></div>
+      <div class="result"><button class="say" id="lisay" data-say="yaralı" aria-label="Озвучить результат"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr" id="lires">yaralı</p><p class="ru" id="liru">пострадавший</p></div></div>
+    </div>
+    <h3 class="h3">Диалог у колонки</h3>
+    <div class="chat" id="chat">
+      <div class="bub l"><span class="who">сотрудник</span><button class="say" data-say="Hoş geldiniz!" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><p class="tr" lang="tr" style="margin:0">Hoş geldiniz!</p><span class="ru">Добро пожаловать!</span></div>
+      <div class="bub r bg-yellow"><span class="who">ты</span><button class="say" data-say="Merhaba. Depoyu doldurun, lütfen. Benzin." aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><p class="tr" lang="tr" style="margin:0">Merhaba. Depoyu doldurun, lütfen. Benzin.</p><span class="ru" style="color:#1d1d1d;opacity:.75">Здравствуйте. Полный бак, пожалуйста. Бензин.</span></div>
+      <div class="bub l"><span class="who">сотрудник</span><button class="say" data-say="Tamam. Kartla mı, nakit mi?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><p class="tr" lang="tr" style="margin:0">Tamam. Kartla mı, nakit mi?</p><span class="ru">Хорошо. Картой или наличными?</span></div>
+      <div class="bub r bg-yellow"><span class="who">ты</span><button class="say" data-say="Kartla. Fiş alabilir miyim?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><p class="tr" lang="tr" style="margin:0">Kartla. Fiş alabilir miyim?</p><span class="ru" style="color:#1d1d1d;opacity:.75">Картой. Можно чек?</span></div>
+      <div class="bub l"><span class="who">сотрудник</span><button class="say" data-say="Tabii, buyurun. İyi yolculuklar!" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><p class="tr" lang="tr" style="margin:0">Tabii, buyurun. İyi yolculuklar!</p><span class="ru">Конечно, держите. Счастливого пути!</span></div>
+    </div>
+    <p class="txt">Разговорно говорят короче: <b lang="tr">Full, lütfen</b>. На сумму: <b lang="tr">Elli liralık benzin, lütfen</b>, бензина на пятьдесят лир. Вот тебе и <span lang="tr">-lık</span> в бою.</p>
+    <div class="mini" data-mini='{"q":"Ты хочешь найти заправку. Что спросишь у прохожего?","o":["Benzinli nerede?","Benzinlik nerede?","Benzin nerede?"],"a":1,"why":"<b>benzinlik</b> это место для бензина, заправка. <b>benzinli</b> значит \"на бензине\", так говорят про машину. Спросишь benzinli nerede, и прохожий начнёт искать чью-то машину."}'></div>
+  </div>
+</section>
+
+
+<div class="wrap bandwrap"><div class="marq bg-pink ink grain" aria-hidden="true"><div class="row" lang="tr"><span>Full, lütfen</span><span class="sl">/</span><span>Buyurun</span><span class="sl">/</span><span>Hoş geldiniz</span><span class="sl">/</span><span>İyi yolculuklar</span><span class="sl">/</span><span>Full, lütfen</span><span class="sl">/</span><span>Buyurun</span><span class="sl">/</span><span>Hoş geldiniz</span><span class="sl">/</span><span>İyi yolculuklar</span><span class="sl">/</span></div></div></div>
+<!-- ============ S9 POLICE ============ -->
+<section class="sec" id="s9" data-title="Полиция и 112">
+  <div class="wrap">
+    <div class="shead"><div><span class="secnum">/09</span>
+    <h2 class="h2">Полицейский: <span class="c-blue">глагол в конце,</span> документы в руке</h2></div><div class="vis bg-pink grain" aria-label="Иллюстрация к разделу"><button class="tag t1" data-say="Buyurun">Buyurun <span class="o bg-yellow"><svg class="ic"><use href="#i-doc"/></svg></span></button><button class="tag t2" data-say="Kaza oldu">Kaza oldu <span class="o bg-orange"><svg class="ic"><use href="#i-alert"/></svg></span></button><button class="tag t3" data-say="112">112 <span class="o bg-blue"><svg class="ic"><use href="#i-phone"/></svg></span></button><span class="pix w" data-pixel="police" aria-hidden="true"></span></div></div>
+    <div class="split txt">
+      <p class="lead">Остановили. Полицейский говорит: <b lang="tr">Ehliyet ve ruhsat, lütfen</b>. Права и документы на машину. Ты говоришь <b lang="tr">Buyurun</b> и протягиваешь. Всё. Это вся сцена, если документы под рукой.</p>
+      <p>Где у прокатной машины лежит ruhsat, спроси на стойке. Права и договор держи рядом. Дальше одна фраза, которая объясняет всё: машина не твоя, ты её арендовал. И тут турецкий покажет свой характер.</p>
+    </div>
+    <div class="sov card" id="sov">
+      <p class="sovlbl" id="sovlbl">Как сказали бы по-русски: "Я взял напрокат эту машину вчера"</p>
+      <div class="sovrow" id="sovrow" lang="tr">
+        <span class="chip" data-tr="0" data-ru="0"><b>Ben</b><small>я</small></span>
+        <span class="chip vb" data-tr="3" data-ru="1"><b>kiraladım</b><small>взял напрокат</small></span>
+        <span class="chip" data-tr="1" data-ru="2"><b>bu arabayı</b><small>эту машину</small></span>
+        <span class="chip" data-tr="2" data-ru="3"><b>dün</b><small>вчера</small></span>
+      </div>
+      <div class="btnrow" style="margin-top:16px"><button class="btn pink sm" id="sovbtn">Как скажет турок</button><button class="say" id="sovsay" data-say="Ben bu arabayı dün kiraladım." aria-label="Озвучить фразу"><svg class="ic"><use href="#i-speaker"/></svg></button></div>
+    </div>
+    <p class="txt">В русском порядок гуляет. В турецком глагол всегда в конце. Как подпись под договором: сначала всё остальное, потом подпись.</p>
+    <h3 class="h3">Одно слово вместо трёх: kiraladım</h3>
+    <div class="builder card" id="kira">
+      <div class="blocks" lang="tr">
+        <span class="blk k-root"><b>kira</b><small>аренда</small></span>
+        <span class="blk k-a"><b>la</b><small>делает глагол: арендовать</small></span>
+        <span class="blk k-a2"><b>dı</b><small>прошедшее время</small></span>
+        <span class="blk k-q"><b>m</b><small>я</small></span>
+      </div>
+      <div class="result"><button class="say" data-say="Arabayı kiraladım." aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="tr">Arabayı <span class="r">kira</span><span class="a">la</span><span class="a2">dı</span><span class="q">m</span>.</p><p class="ru">Я арендовал машину. И кто бы ты ни был, слово одно: рода в турецком нет.</p></div></div>
+    </div>
+    <h3 class="h3">Фразы для полицейского и аварии</h3>
+    <div class="tbl">
+      <div class="trow"><button class="say" data-say="Ehliyet ve ruhsat, lütfen." aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">Ehliyet ve ruhsat, lütfen.</span><span class="tl">эхлийет ве рухсат лютфен</span><span class="ru">Права и документы на машину, пожалуйста.</span></div>
+      <div class="trow"><button class="say" data-say="Buyurun." aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">Buyurun.</span><span class="tl">буюрун</span><span class="ru">Пожалуйста, вот.</span></div>
+      <div class="trow"><button class="say" data-say="Arabayı kiraladım." aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">Arabayı kiraladım.</span><span class="tl">арабайы кираладым</span><span class="ru">Я взял машину напрокат.</span></div>
+      <div class="trow"><button class="say" data-say="Kira sözleşmesi burada." aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">Kira sözleşmesi burada.</span><span class="tl">кира сёзлешмеси бурада</span><span class="ru">Договор аренды здесь.</span></div>
+      <div class="trow"><button class="say" data-say="İngilizce biliyor musunuz?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">İngilizce biliyor musunuz?</span><span class="tl">ингилиздже билиёр мусунуз</span><span class="ru">Вы говорите по-английски?</span></div>
+      <div class="trow"><button class="say" data-say="Anlamıyorum." aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">Anlamıyorum.</span><span class="tl">анламыёрум</span><span class="ru">Я не понимаю.</span></div>
+      <div class="trow"><button class="say" data-say="Kaza oldu." aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">Kaza oldu.</span><span class="tl">каза олду</span><span class="ru">Произошла авария.</span></div>
+      <div class="trow"><button class="say" data-say="Yaralı var." aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><span class="tr" lang="tr">Yaralı var.</span><span class="tl">яралы вар</span><span class="ru">Есть пострадавшие. (Тот самый <span lang="tr">-lı</span> с заправки.)</span></div>
+    </div>
+    <div class="grid2" style="margin-top:14px">
+      <div class="bign bg-orange grain"><span class="num" style="color:inherit;opacity:.8">единый номер экстренных служб</span><b class="count" data-to="112">112</b><p style="margin:0;font-weight:600">Полиция, жандармерия, скорая, пожарные. С 2021 года по всей стране, по данным МВД Турции.</p></div>
+      <div class="bign bg-beige grain"><span class="num" style="color:inherit;opacity:.7">справочная для иностранцев YİMER</span><b>157</b><p style="margin:0;font-weight:600">По данным миграционной службы. Отвечает на вопросы. Для экстренных случаев не предназначена.</p></div>
+    </div>
+    <p class="txt" style="margin-top:16px">Авария с прокатной машиной: звони ещё и в прокат, номер в договоре. А как прокат передаёт штрафы, <span lang="tr">trafik cezası</span>, узнай на стойке. Не после возврата. До.</p>
+  </div>
+</section>
+
+<!-- ============ OSHIBKI ============ -->
+<section class="sec" id="oshibki" data-title="Ошибки">
+  <div class="wrap">
+    <div class="shead"><div><span class="secnum">/10</span>
+    <h2 class="h2">Где ошибаются <span class="c-orange">русскоязычные</span></h2></div><div class="vis bg-orange grain" aria-label="Иллюстрация к разделу"><button class="tag t1" data-say="kiralayabilir miyim">kiralayabilir miyim <span class="o bg-green"><svg class="ic"><use href="#i-check"/></svg></span></button><button class="tag t2" data-say="yakıt kapağı">yakıt kapağı <span class="o bg-yellow"><svg class="ic"><use href="#i-check"/></svg></span></button><button class="tag t3" data-say="motorin">motorin <span class="o bg-blue"><svg class="ic"><use href="#i-fuel"/></svg></span></button><span class="pix " data-pixel="cone" aria-hidden="true"></span></div></div>
+    <p class="lead">Не потому что глупые. Потому что русский подсказывает не то. Восемь мин на дороге.</p>
+    <div class="mist">
+      <div class="mc"><p class="bad"><svg class="ic"><use href="#i-x"/></svg><span lang="tr">kiralayabilirmiyim?</span></p><p class="good"><svg class="ic"><use href="#i-check"/></svg><span lang="tr">kiralayabilir miyim?</span></p><p>В русском частица "ли" стоит отдельно, и в турецком mi тоже. Пишем раздельно.</p></div>
+      <div class="mc"><p class="bad"><svg class="ic"><use href="#i-x"/></svg><span lang="tr">kiralaabilir miyim?</span></p><p class="good"><svg class="ic"><use href="#i-check"/></svg><span lang="tr">kiralayabilir miyim?</span></p><p>Две гласные рядом турок не любит. Между ними встаёт y.</p></div>
+      <div class="mc"><p class="bad"><svg class="ic"><use href="#i-x"/></svg>"Срок шесть месяцев считаю от аренды"</p><p class="good"><svg class="ic"><use href="#i-check"/></svg>Считаю от <span lang="tr">giriş tarihi</span>, даты въезда</p><p>Прокат здесь вообще ни при чём. Статья 88 считает от въезда.</p></div>
+      <div class="mc"><p class="bad"><svg class="ic"><use href="#i-x"/></svg>"kasko есть, значит я не плачу"</p><p class="good"><svg class="ic"><use href="#i-check"/></svg>Смотрю строку <span lang="tr">muafiyet</span></p><p>Каско с франшизой. Франшиза твоя. История с подругой как раз про это.</p></div>
+      <div class="mc"><p class="bad"><svg class="ic"><use href="#i-x"/></svg><span lang="tr">yakıt kapakı</span></p><p class="good"><svg class="ic"><use href="#i-check"/></svg><span lang="tr">yakıt kapağı</span></p><p>k между гласными в многосложном слове становится ğ. Русскому уху ğ не слышно, поэтому её забывают.</p></div>
+      <div class="mc"><p class="bad"><svg class="ic"><use href="#i-x"/></svg>motorin это моторное масло</p><p class="good"><svg class="ic"><use href="#i-check"/></svg><span lang="tr">motorin</span> это дизель</p><p>Русское ухо слышит "мотор". Турецкий бак слышит "дизель". Слушай бак.</p></div>
+      <div class="mc"><p class="bad"><svg class="ic"><use href="#i-x"/></svg><span lang="tr">Elli lira benzin, lütfen</span></p><p class="good"><svg class="ic"><use href="#i-check"/></svg><span lang="tr">Elli liralık benzin, lütfen</span></p><p>Русское "бензина на 50" обходится без окончания. Турецкому нужен -lık: "на сколько".</p></div>
+      <div class="mc"><p class="bad"><svg class="ic"><use href="#i-x"/></svg><span lang="tr">Kiraladım bu arabayı dün</span></p><p class="good"><svg class="ic"><use href="#i-check"/></svg><span lang="tr">Bu arabayı dün kiraladım</span></p><p>Русский порядок свободный, турецкий нет. Глагол в конец, как подпись.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ISKLYUCHENIYA + ITOG ============ -->
+<section class="sec" id="iskl" data-title="Исключения и итог">
+  <div class="wrap">
+    <span class="secnum">/11</span>
+    <h2 class="h2">Исключения: где правило <span class="c-yellow">отдыхает</span></h2>
+    <div class="grid2">
+      <div class="card hov"><p class="tr" lang="tr"><span class="r">otopark</span> → <span class="r">otopark</span><span class="a">ı</span>, не otoparğı</p><p class="ru" style="margin-top:6px">Односложное park k не меняет. Даже внутри otopark. <span lang="tr">Otelin otoparkı</span>, парковка отеля. А многосложное меняет: <span lang="tr">trafik</span> → <span lang="tr">İstanbul'un trafiği</span>.</p></div>
+      <div class="card hov"><p class="tr" lang="tr"><span class="r">ehliyet</span> → <span class="r">ehliyet</span><span class="a">im</span>, не ehliyedim</p><p class="ru" style="margin-top:6px">Многие заимствования на t не озвончаются. <span lang="tr">Ehliyetim burada</span>, мои права здесь. Учи их как есть.</p></div>
+      <div class="card hov"><p class="tr" lang="tr"><span class="r">bekle</span> → <span class="r">bekle</span><span class="a">n</span><span class="a2">mez</span></p><p class="ru" style="margin-top:6px">Корень на гласную: вместо ıl/il ставят просто n. <span lang="tr">Burada beklenmez</span>, здесь не ждут.</p></div>
+      <div class="card hov"><p class="tr" lang="tr"><span class="r">kasko</span> → <span class="r">kasko</span><span class="bf">s</span><span class="a">u</span> и <span class="r">kasko</span><span class="a">lu</span></p><p class="ru" style="margin-top:6px">Гласная на конце. В паровозе нужна s: <span lang="tr">aracın kaskosu</span>, каско машины. А -lu клеится сразу, без связки.</p></div>
+    </div>
+    <h3 class="h3">Шпаргалка: тест на адекватность</h3>
+    <div class="cheat bg-yellow grain">
+      <ul>
+        <li><span>Хочешь попросить</span><svg class="ic"><use href="#i-right"/></svg><span class="tr" lang="tr">-(y)abilir miyim?</span></li>
+        <li><span>На щите -maz / -mez</span><svg class="ic"><use href="#i-right"/></svg><span>это запрет для всех</span></li>
+        <li><span>Два существительных подряд</span><svg class="ic"><use href="#i-right"/></svg><span>второе тащит <b lang="tr">&nbsp;-ı / -sı</b></span></li>
+        <li><span>k между гласными</span><svg class="ic"><use href="#i-right"/></svg><span><b lang="tr">ğ</b>, кроме односложных вроде park</span></li>
+        <li><span>С чем? / На сколько?</span><svg class="ic"><use href="#i-right"/></svg><span class="tr" lang="tr">-lı / -lık</span></li>
+        <li><span>Говоришь с полицейским</span><svg class="ic"><use href="#i-right"/></svg><span>глагол в конец</span></li>
+      </ul>
+    </div>
+    <p class="lead" style="margin-top:22px">Договор читаешь до подписи. Машину фоткаешь до поездки. Турецкий учишь до отпуска. Порядок важен везде. Даже в предложении.</p>
+  </div>
+</section>
+
+<!-- ============ TEST ============ -->
+<section class="sec" id="test" data-title="Тест">
+  <div class="wrap">
+    <div class="shead"><div><span class="secnum">/12</span>
+    <h2 class="h2">Тест: <span class="c-pink">10 заданий,</span> разбор сразу</h2></div><div class="vis bg-pink grain" aria-label="Иллюстрация к разделу"><button class="tag t1" data-say="Aferin!">Aferin! <span class="o bg-yellow"><svg class="ic"><use href="#i-check"/></svg></span></button><button class="tag t2" data-say="Tekrar">Tekrar <span class="o bg-green"><svg class="ic"><use href="#i-refresh"/></svg></span></button><button class="tag t3" data-say="Başarılar!">Başarılar! <span class="o bg-blue"><svg class="ic"><use href="#i-flag"/></svg></span></button><span class="pix " data-pixel="trophy" aria-hidden="true"></span></div></div>
+    <p class="lead">Выбирай, вписывай, собирай. Ошибка: читай почему. Турецкие буквы есть кнопками под полями.</p>
+    <div class="score"><b id="scoreTxt">Верно: 0 из 10</b><span class="sbar"><i id="scoreBar"></i></span><button class="btn ghost sm" id="exReset"><svg class="ic"><use href="#i-refresh"/></svg>Заново</button></div>
+    <div class="exlist" id="exList"></div>
+  </div>
+</section>
+
+
+<!-- ============ AD ============ -->
+<section class="sec ad" id="ad" data-title="Платформа">
+  <div class="wrap">
+    <h2 class="h2">Вот так разобрана <span class="c-yellow">одна тема.</span> На платформе <span class="c-pink">так разобраны все</span></h2>
+    <p class="lead">Я сделал Alterna Timur, платформу по турецкому от A0 до C1. Тот же подход, что на этой странице: по-русски, через истории и схемы, с примерами, переводом и упражнениями.</p>
+    <div class="adtimer bg-beige grain">
+      <div class="clock" data-timer>00:00</div>
+      <p>Столько ты на этой теме. Умножь на 127 оставшихся гайдов: <b id="adHours">около часа</b>, и каждый урок уже собран. Не надо ничего искать.</p>
+    </div>
+
+    <h3 class="h3">Две вещи, которые я слышу чаще всего</h3>
+    <div class="grid2">
+      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">"На стойке турецкий вылетает из головы"</span><span class="pc">Дома всё помнишь. А перед сотрудником, полицейским или после царапины остаются English и жесты. Стресс стирает всё, что выучено списком.</span><span class="pc more">На платформе фразы разобраны по ситуациям: врач, банк, касса. Одна ситуация, одна схема, одно упражнение вслух. В голове остаётся сцена, а сцену стресс не стирает.</span></button>
+      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">"Читаю надписи по слогам"</span><span class="pc">Щит DİKKAT уже позади, а ты ещё на втором слоге. Вывески, табло, договор: все слова вроде знакомые, а скорости нет.</span><span class="pc more">Скорость чтения это 131 блок лексики по темам и 109 интерактивных ресурсов: слова, тексты, диалоги, аудирование. Видишь слово десять раз в разных местах, и на одиннадцатый читаешь его целиком.</span></button>
+    </div>
+
+    <h3 class="h3">Для кого это</h3>
+    <div class="grid2" id="personas">
+      <button class="tgl" role="switch" aria-checked="false"><span class="sw"></span><span class="t4">Едешь в Турцию и берёшь машину</span><span class="pc">Хочется спросить про muafiyet, а не кивать.</span></button>
+      <button class="tgl" role="switch" aria-checked="false"><span class="sw"></span><span class="t4">Живёшь в Турции или переезжаешь</span><span class="pc">Банк, врач, школа, соседи. Каждый день, а не раз в отпуск.</span></button>
+      <button class="tgl" role="switch" aria-checked="false"><span class="sw"></span><span class="t4">Начинаешь с нуля</span><span class="pc">Уровни начинаются с A0. Начинаешь с самого начала.</span></button>
+      <button class="tgl" role="switch" aria-checked="false"><span class="sw"></span><span class="t4">Готовишься к экзамену</span><span class="pc">32 блока по экзаменам: A1, A2, B1, B2, C1, по каждому отдельно.</span></button>
+    </div>
+    <p class="mut" id="persMsg" style="margin-top:12px">Отметь, что про тебя.</p>
+
+    <h3 class="h3">Что внутри</h3>
+    <div class="facts">
+      <div class="fact bg-pink grain"><div class="top3"><span class="num" style="color:inherit">/01</span><svg class="ic"><use href="#i-layers"/></svg></div><span class="n count" data-to="128">128</span><b>гайдов по грамматике</b><small>58 для A1-A2 и 70 для B1-C1. Разобраны как на канале.</small></div>
+      <div class="fact bg-yellow grain"><div class="top3"><span class="num" style="color:inherit">/02</span><svg class="ic"><use href="#i-bubble"/></svg></div><span class="n count" data-to="131">131</span><b>блок лексики по темам</b><small>Не список слов, а то, что реально говорят.</small></div>
+      <div class="fact bg-green grain"><div class="top3"><span class="num" style="color:inherit">/03</span><svg class="ic"><use href="#i-puzzle"/></svg></div><span class="n count" data-to="109">109</span><b>интерактивных ресурсов</b><small>Слова, тексты, диалоги, аудирование, игры на запоминание. 63 для A0-A2 и 46 для B1-C1.</small></div>
+      <div class="fact bg-blue grain"><div class="top3"><span class="num" style="color:inherit">/04</span><svg class="ic"><use href="#i-trophy"/></svg></div><span class="n count" data-to="32">32</span><b>блока по экзаменам</b><small>A1, A2, B1, B2, C1, по каждому отдельно.</small></div>
+      <div class="fact bg-orange grain"><div class="top3"><span class="num" style="color:inherit">/05</span><svg class="ic"><use href="#i-briefcase"/></svg></div><span class="n count" data-to="36">36</span><b>гайдов по работе</b><small>Для тех, кто ищет работу или уже работает.</small></div>
+      <div class="fact bg-beige grain"><div class="top3"><span class="num" style="color:inherit">/06</span><svg class="ic"><use href="#i-film"/></svg></div><span class="n count" data-to="1716">1716</span><b>материалов по уровням</b><small>Фильмы, книги, мультфильмы, подкасты, приложения, YouTube.</small></div>
+    </div>
+
+    <h3 class="h3">Как это распределено по уровням</h3>
+    <div class="card">
+      <div class="bars" id="bars">
+        <div class="bcol"><div class="bxw"><div class="bx bg-pink" style="height:82.9%">58</div></div><small>грамматика A1-A2</small></div>
+        <div class="bcol"><div class="bxw"><div class="bx bg-pink" style="height:100%">70</div></div><small>грамматика B1-C1</small></div>
+        <div class="bcol"><div class="bxw"><div class="bx bg-green" style="height:90%">63</div></div><small>интерактив A0-A2</small></div>
+        <div class="bcol"><div class="bxw"><div class="bx bg-green" style="height:65.7%">46</div></div><small>интерактив B1-C1</small></div>
+      </div>
+    </div>
+
+    <h3 class="h3">Как выглядит изнутри</h3>
+    <div class="vids">
+      <figure class="vid" style="margin:0"><video muted loop playsinline preload="none" poster="media/v-grammar.jpg" data-src="media/v-grammar.mp4" aria-label="Запись экрана: гайд по грамматике"></video><p>Гайд по грамматике</p></figure>
+      <figure class="vid" style="margin:0"><video muted loop playsinline preload="none" poster="media/v-cartoons.jpg" data-src="media/v-cartoons.mp4" aria-label="Запись экрана: мультфильмы по уровням"></video><p>Мультфильмы по уровням</p></figure>
+      <figure class="vid" style="margin:0"><video muted loop playsinline preload="none" poster="media/v-podcasts.jpg" data-src="media/v-podcasts.mp4" aria-label="Запись экрана: подкасты по уровням"></video><p>Подкасты A1-C1</p></figure>
+    </div>
+
+    <h3 class="h3">Пишут ученики</h3>
+    <div class="revs">
+      <figure class="rev" style="margin:0"><img src="media/r1.webp" width="692" height="452" loading="lazy" alt="Сообщение ученицы: несколько раз начинала учить турецкий, теперь каждый день изучает что-то новое, уроки в интересном формате"><p>Скриншот сообщения, без правок</p></figure>
+      <figure class="rev" style="margin:0"><img src="media/r4.webp" width="520" height="676" loading="lazy" alt="Сообщение ученицы: использует материалы вместе с репетитором, нравится подача через личные истории"><p>Скриншот сообщения, без правок</p></figure>
+    </div>
+
+    <div class="price bg-pink grain" style="margin-top:28px" id="price">
+      <div>
+        <p style="font-weight:600;margin:0 0 6px">Alterna Timur · A0 → C1</p>
+        <div class="big">$30</div>
+        <ul style="margin-top:16px">
+          <li><svg class="ic"><use href="#i-check"/></svg>Один раз. Не подписка</li>
+          <li><svg class="ic"><use href="#i-infinity"/></svg>Доступ навсегда</li>
+          <li><svg class="ic"><use href="#i-layers"/></svg>Все шесть разделов сразу</li>
+        </ul>
+      </div>
+      <div>
+        <div class="calc">
+          <div><b>23¢</b>за один гайд: $30 делим на 128</div>
+          <div><b>&lt; 2¢</b>за материал из библиотеки на 1716</div>
+        </div>
+        <div class="btnrow" style="margin-top:16px">
+          <a class="btn dark" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener"><svg class="ic"><use href="#i-cart"/></svg>Купить за $30</a>
+          <a class="btn ghost" style="border-color:#1d1d1d;color:#1d1d1d" href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener"><svg class="ic"><use href="#i-chat"/></svg>Вопрос в WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="h3">Коротко о главном</h3>
+    <div class="grid2">
+      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">Это подписка?</span><span class="pc">Нет.</span><span class="pc more">$30 один раз. Доступ навсегда. Никаких списаний через месяц.</span></button>
+      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">С какого уровня?</span><span class="pc">С нуля.</span><span class="pc more">Уровни от A0 до C1. Начинаешь там, где ты сейчас, а не там, где начинается учебник.</span></button>
+      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">На каком языке объяснения?</span><span class="pc">На русском.</span><span class="pc more">Как на этой странице: по-русски, с турецкими примерами и переводом. Без объяснений через английский.</span></button>
+      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">Остался вопрос</span><span class="pc">Пиши в WhatsApp.</span><span class="pc more">Кнопка выше, у цены.</span></button>
+    </div>
+  </div>
+</section>
+<div class="buybar" id="buybar" aria-hidden="true"><span>Alterna Timur · $30 навсегда</span><a class="btn pink" tabindex="-1" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener">Купить</a></div>
+
+
+
+
+</main>
+
+<footer class="foot">
+  <div class="wrap grid">
+    <div class="card">
+      <a class="brand" href="#hero" style="margin:0;align-self:flex-start"><svg viewBox="0 0 7 6" shape-rendering="crispEdges" aria-hidden="true"><g fill="#FF79D8"><rect x="1" y="0" width="2" height="1"/><rect x="4" y="0" width="2" height="1"/><rect x="0" y="1" width="7" height="2"/><rect x="1" y="3" width="5" height="1"/><rect x="2" y="4" width="3" height="1"/><rect x="3" y="5" width="1" height="1"/></g></svg>Türkçe за рулём</a>
+      <ul>
+        <li><a href="#s1">Права и срок</a></li><li><a href="#s2">Договор аренды</a></li><li><a href="#s7">Знаки</a></li><li><a href="#test">Тест</a></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 style="font-size:22px">Вопрос про платформу?</h3>
+      <div class="rounds"><a class="bg-green" href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg class="ic"><use href="#i-chat"/></svg></a><a class="bg-pink" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener" aria-label="Купить доступ"><svg class="ic"><use href="#i-cart"/></svg></a><a class="bg-yellow" href="#ad" aria-label="К описанию платформы"><svg class="ic"><use href="#i-arrow"/></svg></a></div>
+      
+      <p class="copy">2026 · Alterna Timur</p>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+  var $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function toast(t){var el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(function(){el.classList.remove('on')},2800)}
+
+  /* ---------- pixel art ---------- */
+  var PIX={car:["....PPPPPPP.....","...PBBBPBBBBP...","..PBBBBPBBBBBP..",".PPPPPPPPPPPPPPP","PPPPPPPPPPPPPPPY","PPPPPPPPPPPPPPPP","PP.KKK.PPPP.KKKP","...KWK......KWK."],
+    idcard:["KKKKKKKKKKKKKK","KWWWWWWWWWWWWK","KWPPPWWKKKKKWK","KWPPPWWWWWWWWK","KWPPPWWKKKKWWK","KWWWWWWWWWWWWK","KWKKKKKKKKKKWK","KWWWWWWWWWWWWK","KKKKKKKKKKKKKK"],
+    doc:["KKKKKKK...","KWWWWWKK..","KWKKKWWWK.","KWWWWWWWK.","KWKKKKKWK.","KWWWWWWWK.","KWKKKKKWK.","KWWWWWWWK.","KWKKKWWWK.","KWWWWOOOK.","KWWWWOOOK.","KKKKKKKKK."],
+    key:["..KKKK..........",".KYYYYK.........","KYYKKYYKKKKKKKK.","KYK..KYYYYYYYYYK","KYYKKYYKKKKYKYK.",".KYYYYK....KYKYK","..KKKK.....KKKK."],
+    train:["..KK............","..KK..PPPPPPPP..",".OOOOOPBBWBBWP..",".OOOOOPBBWBBWP..","OOOOOOPPPPPPPP..","OYOOOOPPPPPPPPP.","OOOOOOOPPPPPPPP.","KKKKKKKKKKKKKKK.",".KWK.KWK..KWK...","..K...K....K...."],
+    camera:["...KKK......",".KKKKKKKKKK.","KWWWWWWWWWWK","KWWKKKKWWYWK","KWKBBBBKWWWK","KWKBWBBKWWWK","KWKBBBBKWWWK","KWWKKKKWWWWK",".KKKKKKKKKK."],
+    gate:["KKKK............","KYYK............","KYYKOOWWOOWWOOWW","KKKKOOWWOOWWOOWW","KKKK............","KWWK............","KKKK............","KKKK............","KKKK............"],
+    stop:["...OOOOO...","..OWWWWWO..",".OWOOOOOWO.","OWOOOOOOOWO","OWWWWWWWWWO","OWWWWWWWWWO","OWOOOOOOOWO",".OWOOOOOWO.","..OWWWWWO..","...OOOOO...",".....K.....",".....K.....","....KKK...."],
+    pump:[".KKKKKKKK...",".KBBBBBBK...",".KBWWWWBK.K.",".KBWWWWBK.K.",".KBBBBBBKKK.",".KOOOOOOK.K.",".KOYYYYOK.K.",".KOOOOOOK.K.",".KOOOOOOKKK.",".KOOOOOOK...",".KOOOOOOK...","KKKKKKKKKK.."],
+    police:["......BO........","....WWWWWWW.....","...WBBBWBBBBW...","..WBBBBWBBBBBW..",".WWWWWWWWWWWWWWW","WWBBBBBBBBBBBBWY","WWWWWWWWWWWWWWWW","WW.KKK.WWWW.KKKW","...KWK......KWK."],
+    cone:[".....O.....","....OOO....","....WWW....","...OOOOO...","...WWWWW...","..OOOOOOO..","..OOOOOOO..",".WWWWWWWWW.",".OOOOOOOOO.","KKKKKKKKKKK"],
+    trophy:["YYYYYYYYYYYY","Y.YYYYYYYY.Y","Y.YYYYYYYY.Y",".YYYYYYYYYY.","..YYYYYYYY..","...YYYYYY...",".....YY.....",".....YY.....","...KKKKKK...","...KKKKKK..."],
+    card:["KKKKKKKKKKKKKK","KPPPPPPPPPPPPK","KKKKKKKKKKKKKK","KPPPPPPPPPPPPK","KPYYPPPPPPPPPK","KPYYPPPPPPPPPK","KPPPPPPWWWWPPK","KKKKKKKKKKKKKK"]};
+  var PC={P:'#FF79D8',B:'#467AFF',Y:'#FFD569',K:'#1d1d1d',W:'#F7EEDF',O:'#F7562C',G:'#9FC750'};
+  $$('[data-pixel]').forEach(function(el){var m=PIX[el.getAttribute('data-pixel')];if(!m)return;var w=m[0].length,h=m.length,r='';m.forEach(function(row,y){for(var x=0;x<row.length;x++){var c=row[x];if(c!=='.')r+='<rect x="'+x+'" y="'+y+'" width="1.02" height="1.02" fill="'+PC[c]+'"/>'}});el.innerHTML='<svg viewBox="0 0 '+w+' '+h+'" shape-rendering="crispEdges">'+r+'</svg>'});
+
+  /* ---------- speech ---------- */
+  var trVoice=null,hasTTS='speechSynthesis' in window,warned=false;
+  function pickVoice(){if(!hasTTS)return;var v=speechSynthesis.getVoices();trVoice=v.filter(function(x){return /^tr(-|_|$)/i.test(x.lang)})[0]||null}
+  if(hasTTS){pickVoice();if(typeof speechSynthesis.addEventListener==='function')speechSynthesis.addEventListener('voiceschanged',pickVoice);else speechSynthesis.onvoiceschanged=pickVoice}
+  function say(t,btn){
+    if(!hasTTS){toast('Этот браузер не умеет озвучивать');return}
+    try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang='tr-TR';if(trVoice)u.voice=trVoice;u.rate=.88;
+      $$('.say.on').forEach(function(b){b.classList.remove('on')});if(btn)btn.classList.add('on');
+      u.onend=u.onerror=function(){if(btn)btn.classList.remove('on')};speechSynthesis.speak(u);
+      if(!trVoice&&!warned){warned=true;toast('Турецкого голоса в системе нет, читаю тем, что есть')}
+    }catch(e){toast('Озвучка не сработала')}
+  }
+  window.__say=say;
+  document.addEventListener('click',function(e){var b=e.target.closest('[data-say]');if(b){e.preventDefault();say(b.getAttribute('data-say'),b)}});
+
+  /* ---------- timer ---------- */
+  var t0=Date.now();
+  function fmt(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+  function tick(){var s=Math.floor((Date.now()-t0)/1000);$$('[data-timer]').forEach(function(el){el.textContent=fmt(s)});
+    var h=$('#adHours');if(h){var tot=Math.round(127*Math.max(s,30)/60),hh=Math.floor(tot/60),mm=tot%60;h.textContent='около '+(hh?hh+' ч ':'')+mm+' мин'}}
+  tick();setInterval(tick,1000);
+
+  /* ---------- sheet + progress ---------- */
+  var secs=$$('main section[data-title]').filter(function(s){return s.id!=='hero'});
+  var colors=['var(--pink)','var(--yellow)','var(--green)','var(--blue)','var(--orange)','var(--beige)'];
+  var list=$('#sheetList');
+  secs.forEach(function(s,i){var li=document.createElement('li');li.innerHTML='<a href="#'+s.id+'"><i style="background:'+colors[i%colors.length]+'">'+String(i).padStart(2,'0')+'</i>'+s.getAttribute('data-title')+'</a>';list.appendChild(li)});
+  var sheet=$('#sheet'),opener=$('#routeOpen');
+  function openSheet(){sheet.classList.add('on');setTimeout(function(){var c=$('.xbtn',sheet);c&&c.focus()},30)}
+  function closeSheet(){sheet.classList.remove('on');opener.focus()}
+  opener.addEventListener('click',openSheet);
+  sheet.addEventListener('click',function(e){if(e.target.closest('[data-close]'))closeSheet();else if(e.target.closest('a')){sheet.classList.remove('on')}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&sheet.classList.contains('on'))closeSheet()});
+  var prog=$('#prog'),buybar=$('#buybar'),adSec=$('#ad'),foot=$('.foot');
+  function onScroll(){var d=document.documentElement,max=d.scrollHeight-d.clientHeight,p=max>0?d.scrollTop/max:0;prog.style.transform='scaleX('+p+')';
+    var y=window.innerHeight*.35,cur=null;secs.forEach(function(s){if(s.getBoundingClientRect().top<y)cur=s.id});
+    $$('a',list).forEach(function(a){a.classList.toggle('cur',a.getAttribute('href')==='#'+cur)});
+    if(buybar&&adSec){var r=adSec.getBoundingClientRect(),f=foot.getBoundingClientRect();var on=r.top<window.innerHeight*.6&&f.top>window.innerHeight-20&&!($('#price').getBoundingClientRect().top<window.innerHeight&&$('#price').getBoundingClientRect().bottom>0);buybar.classList.toggle('on',on);buybar.setAttribute('aria-hidden',on?'false':'true');var a=$('a',buybar);a&&a.setAttribute('tabindex',on?'0':'-1')}}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* ---------- flips + toggles ---------- */
+  $$('.flip').forEach(function(f){f.addEventListener('click',function(){var on=f.classList.toggle('on');f.setAttribute('aria-pressed',on?'true':'false')})});
+  $$('.tgl[aria-expanded]').forEach(function(t){t.addEventListener('click',function(){t.setAttribute('aria-expanded',t.getAttribute('aria-expanded')==='true'?'false':'true')})});
+  var pers=$$('#personas .tgl');
+  pers.forEach(function(t){t.addEventListener('click',function(){t.setAttribute('aria-checked',t.getAttribute('aria-checked')==='true'?'false':'true');var n=pers.filter(function(x){return x.getAttribute('aria-checked')==='true'}).length;var m=$('#persMsg');m.textContent=n?('Отмечено '+n+' из 4. Платформа собрана как раз под это.'):'Отметь, что про тебя.'})});
+  var chk=$$('#chk input');chk.forEach(function(c){c.addEventListener('change',function(){var n=chk.filter(function(x){return x.checked}).length;$('#chkmsg').textContent=n===5?'Отмечено 5 из 5. Можно ехать.':'Отмечено '+n+' из 5.'})});
+
+  /* ---------- helpers for builders ---------- */
+  function blk(cls,txt,cap){return '<span class="blk '+cls+'"><b>'+txt+'</b><small>'+cap+'</small></span>'}
+  function popIn(container){if(reduce||!window.gsap)return;gsap.fromTo($$('.blk',container),{y:34,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.5,stagger:.18,ease:'back.out(1.6)'})}
+  function markVowel(root,v){var i=root.lastIndexOf(v);return root.slice(0,i)+'<u>'+v+'</u>'+root.slice(i+1)}
+  function lastV(w){var m=w.match(/[aeıioöuü]/g);return m?m[m.length-1]:''}
+
+  /* ---------- -abilir builder ---------- */
+  var VB={kirala:{buf:'y',ab:'abil',full:'Kiralayabilir miyim?',ru:'Можно мне арендовать?'},ekle:{buf:'y',ab:'ebil',full:'Ekleyebilir miyim?',ru:'Можно добавить?'},al:{buf:'',ab:'abil',full:'Alabilir miyim?',ru:'Можно взять?'},'öde':{buf:'y',ab:'ebil',full:'Ödeyebilir miyim?',ru:'Можно оплатить?'}};
+  function buildV(v,anim){var d=VB[v];var html=blk('k-root',markVowel(v,lastV(v)),'корень');
+    html+=d.buf?blk('k-buf','y','связка: две гласные не дружат'):blk('ghost','·','связка не нужна: корень на согласную');
+    html+=blk('k-a',d.ab,'"мочь"')+blk('k-a2','ir','настоящее время')+'<span class="blk k-q gap"><b>mi</b><small>вопрос, пишется отдельно</small></span>'+blk('k-q','yim','я');
+    var c=$('#blocks');c.innerHTML=html;$$('#harm .opt').forEach(function(o){o.classList.toggle('win',o.getAttribute('data-o')===d.ab)});
+    $('#bres').textContent=d.full;$('#bru').textContent=d.ru;$('#bsay').setAttribute('data-say',d.full);if(anim)popIn(c)}
+  $$('#builder .vsw button').forEach(function(b){b.addEventListener('click',function(){$$('#builder .vsw button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});buildV(b.getAttribute('data-v'),true)})});
+  buildV('kirala',false);
+
+  /* ---------- izafet + k/ğ ---------- */
+  var IZ=[{a:'kira',b:'sözleşme',add:'si',res:'kira sözleşmesi',ru:'договор аренды',note:'sözleşme кончается на гласную e. Нужна s, и выходит -si.'},
+    {a:'sürücü',b:'belge',add:'si',res:'sürücü belgesi',ru:'водительское удостоверение',note:'belge: последняя гласная e, на конце гласная. Значит -si.'},
+    {a:'trafik',b:'ceza',add:'sı',res:'trafik cezası',ru:'дорожный штраф',note:'ceza: последняя гласная a. Значит -sı.'},
+    {a:'araç',b:'ruhsat',add:'ı',res:'araç ruhsatı',ru:'документы на машину',note:'ruhsat кончается на согласную. Просто -ı, без s.'},
+    {a:'yakıt',b:'kapak',sw:['k','ğ'],add:'ı',res:'yakıt kapağı',ru:'лючок бензобака',note:'Смотри на k: прилетела гласная, и k стала ğ. kapak → kapağı.'},
+    {a:'nüfus',b:'müdürlük',sw:['k','ğ'],add:'ü',res:'nüfus müdürlüğü',ru:'управление по делам населения',note:'k стала ğ, а ü в корне выбрала -ü.'}];
+  var izsw=$('#izsw');IZ.forEach(function(d,i){var b=document.createElement('button');b.type='button';b.textContent=d.res;b.setAttribute('aria-pressed',i?'false':'true');b.addEventListener('click',function(){$$('button',izsw).forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});buildIz(i,true)});izsw.appendChild(b)});
+  function buildIz(i,anim){var d=IZ[i],c=$('#izblocks');var stem=d.sw?d.b.slice(0,-1)+'<span class="flipL">'+d.sw[0]+'</span>':d.b;
+    var isS=d.add.length===2;
+    c.innerHTML=blk('k-w',d.a,'вагон: без окончания')+blk('k-root',stem,'паровоз')+(isS?blk('k-buf','s','связка после гласной')+blk('k-a',d.add.slice(1),'окончание'):blk('k-a',d.add,'окончание'));
+    $('#izres').textContent=d.res;$('#izru').textContent=d.ru;$('#izsay').setAttribute('data-say',d.res);$('#iznote').textContent=d.note;
+    var fl=$('.flipL',c);
+    if(anim&&!reduce&&window.gsap){popIn(c);if(fl){gsap.timeline({delay:.6}).to(fl,{rotationX:90,duration:.22,ease:'power2.in',onComplete:function(){fl.textContent=d.sw[1];fl.style.color='var(--orange)'}}).to(fl,{rotationX:0,duration:.3,ease:'back.out(2)'})}}
+    else if(fl){fl.textContent=d.sw[1];fl.style.color='var(--orange)'}}
+  buildIz(0,false);
+
+  /* ---------- passive negative signs ---------- */
+  var PS=[{v:'gir',pre:'',vow:'i',p:'il',n:'mez',sign:'GİRİLMEZ',ru:'въезд запрещён. Дословно: здесь не въезжают.'},
+    {v:'yap',pre:'park',vow:'a',p:'ıl',n:'maz',sign:'PARK YAPILMAZ',ru:'парковка запрещена. Дословно: здесь не паркуются.'},
+    {v:'dön',pre:'sola',vow:'ö',p:'ül',n:'mez',sign:'SOLA DÖNÜLMEZ',ru:'налево не поворачивают.'},
+    {v:'dur',pre:'burada',vow:'u',p:'ul',n:'maz',sign:'BURADA DURULMAZ',ru:'здесь не останавливаются.'},
+    {v:'iç',pre:'sigara',vow:'i',p:'il',n:'mez',sign:'SİGARA İÇİLMEZ',ru:'не курить. Висит и в прокатных машинах.'}];
+  var passw=$('#passw');PS.forEach(function(d,i){var b=document.createElement('button');b.type='button';b.textContent=(d.pre?d.pre+' ':'')+d.v;b.setAttribute('aria-pressed',i?'false':'true');b.addEventListener('click',function(){$$('button',passw).forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});buildP(i,true)});passw.appendChild(b)});
+  function buildP(i,anim){var d=PS[i],c=$('#pasblocks');
+    c.innerHTML=(d.pre?blk('k-w',d.pre,'куда / что'):'')+blk('k-root',markVowel(d.v,d.vow),'корень')+blk('k-a',d.p,'страдательный залог')+blk('k-a2',d.n,'отрицание: "не"');
+    var po=$$('#pas [data-p]'),no=$$('#pas [data-n]');po.forEach(function(o){o.classList.remove('win')});no.forEach(function(o){o.classList.remove('win2')});
+    var res=$('#pasres');res.textContent=d.sign;$('#pasru').textContent=d.ru;
+    function mark(){po.forEach(function(o){o.classList.toggle('win',o.getAttribute('data-p')===d.p)})}
+    function mark2(){no.forEach(function(o){o.classList.toggle('win2',o.getAttribute('data-n')===d.n)})}
+    if(anim&&!reduce&&window.gsap){popIn(c);gsap.delayedCall(.55,mark);gsap.delayedCall(.95,mark2);gsap.fromTo(res,{scale:.9,opacity:0},{scale:1,opacity:1,duration:.4,delay:1.1,ease:'back.out(2)'})}else{mark();mark2()}}
+  buildP(0,false);
+
+  /* ---------- -lı ---------- */
+  var LI=[{w:'yara',vow:'a',s:'lı',res:'yaralı',ru:'пострадавший. Дословно: с раной'},{w:'benzin',vow:'i',s:'li',res:'benzinli',ru:'на бензине'},{w:'kasko',vow:'o',s:'lu',res:'kaskolu',ru:'с каско'},{w:'şoför',vow:'ö',s:'lü',res:'şoförlü',ru:'с водителем: şoförlü araç, машина с шофёром'}];
+  var lisw=$('#lisw');LI.forEach(function(d,i){var b=document.createElement('button');b.type='button';b.textContent=d.w;b.setAttribute('aria-pressed',i?'false':'true');b.addEventListener('click',function(){$$('button',lisw).forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});buildL(i,true)});lisw.appendChild(b)});
+  function buildL(i,anim){var d=LI[i],c=$('#liblocks');c.innerHTML=blk('k-root',markVowel(d.w,d.vow),'корень')+blk('k-a',d.s,'"с чем-то"');
+    var o=$$('#li [data-l]');function mark(){o.forEach(function(x){x.classList.toggle('win',x.getAttribute('data-l')===d.s)})}
+    o.forEach(function(x){x.classList.remove('win')});$('#lires').textContent=d.res;$('#liru').textContent=d.ru;$('#lisay').setAttribute('data-say',d.res);
+    if(anim&&!reduce&&window.gsap){popIn(c);gsap.delayedCall(.45,mark)}else mark()}
+  buildL(0,false);
+
+  /* ---------- inspection ---------- */
+  var INS=[['çizik','чизик','царапина. Каждую в акт. Даже маленькую. Особенно маленькую.'],['göçük','гёчюк','вмятина. Фото под углом, чтобы было видно.'],['cam','джам','стекло. Сколы на лобовом ищи на солнце.'],['far','фар','фара. Целая, не мутная, горит.'],['lastik','ластик','шина. Не резинка для карандаша. Смотри порезы и износ.'],['stepne','степне','запаска. Рядом должен быть kriko, домкрат.'],['yakıt kapağı','якыт капаы','лючок бензобака. Тот самый паровоз с ğ.']];
+  var hs=$$('.hs');function showIns(k){var d=INS[k];hs.forEach(function(h){h.classList.toggle('on',+h.getAttribute('data-k')===k)});$('#inum').textContent='/'+(k+1)+' из 7';$('#itr').textContent=d[0];$('#itl').textContent=d[1];$('#iru').textContent=d[2];$('#isay').setAttribute('data-say',d[0]);
+    if(!reduce&&window.gsap)gsap.fromTo('#itr',{y:10,opacity:0},{y:0,opacity:1,duration:.35})}
+  hs.forEach(function(h){h.addEventListener('click',function(){showIns(+h.getAttribute('data-k'))});h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();showIns(+h.getAttribute('data-k'))}})});
+  showIns(0);
+
+  /* ---------- SOV (manual FLIP) ---------- */
+  var sovrow=$('#sovrow'),sovTr=false;
+  function sovSet(tr,anim){var chips=$$('.chip',sovrow),first=chips.map(function(c){return c.getBoundingClientRect()});
+    chips.slice().sort(function(a,b){return +a.getAttribute(tr?'data-tr':'data-ru')-+b.getAttribute(tr?'data-tr':'data-ru')}).forEach(function(c){sovrow.appendChild(c)});
+    if(anim&&!reduce&&window.gsap){chips.forEach(function(c,i){var l=c.getBoundingClientRect();gsap.fromTo(c,{x:first[i].left-l.left,y:first[i].top-l.top},{x:0,y:0,duration:.7,ease:'power3.inOut'})})}
+    $('#sovlbl').textContent=tr?'Как строит турок: "Ben bu arabayı dün kiraladım". Глагол уехал в конец':'Как сказали бы по-русски: "Я взял напрокат эту машину вчера"';
+    $('#sovbtn').textContent=tr?'Как по-русски':'Как скажет турок';sovTr=tr}
+  $('#sovbtn').addEventListener('click',function(){sovSet(!sovTr,true)});
+
+  /* ---------- mini checks + exercises ---------- */
+  function choiceUI(host,d,onDone){var box=document.createElement('div');box.className='opts';
+    d.o.forEach(function(t,i){var b=document.createElement('button');b.type='button';b.innerHTML=t;b.addEventListener('click',function(){$$('button',box).forEach(function(x){x.disabled=true});var ok=i===d.a;b.classList.add(ok?'ok':'no');if(!ok)$$('button',box)[d.a].classList.add('ok');showWhy(host,ok,d.why);onDone&&onDone(ok)});box.appendChild(b)});host.appendChild(box)}
+  function showWhy(host,ok,why){var w=document.createElement('div');w.className='why';w.innerHTML='<b>'+(ok?'Верно.':'Не совсем.')+'</b> '+why;host.appendChild(w);host.classList.add(ok?'ok':'no')}
+  $$('[data-mini]').forEach(function(m){var d=JSON.parse(m.getAttribute('data-mini'));m.classList.add('exq');m.innerHTML='<div class="exhead"><span class="num">мини-проверка</span><span class="type">выбери</span></div><p class="q">'+d.q+'</p>';choiceUI(m,d)});
+
+  var EX=[
+    {t:'c',q:'Щит GİRİLMEZ значит:',o:['Выезд','Въезд запрещён','Уступи дорогу'],a:1,why:'<b>gir + il + mez</b>: здесь не въезжают. Выезд это ÇIKIŞ, уступи дорогу это YOL VER.'},
+    {t:'c',q:'Как попросить чек?',o:['Fiş alabilirmiyim?','Fiş alaabilir miyim?','Fiş alabilir miyim?'],a:2,why:'<b>mi</b> пишется отдельно. Корень <b>al</b> кончается на согласную, связка y не нужна.'},
+    {t:'i',q:'Собери запрет "налево не поворачивать": SOLA dön + ? + mez',ans:['ül'],ph:'вставь окончание',why:'В корне <b>ö</b>, значит залог <b>ül</b>: SOLA DÖNÜLMEZ.'},
+    {t:'i',q:'yakıt + kapak + ı = yakıt ______',ans:['kapağı'],ph:'напиши слово',why:'Многосложное слово на <b>k</b>, прилетела гласная: k → <b>ğ</b>. Получается kapağı.'},
+    {t:'c',q:'Парковка отеля: otelin ______',o:['otoparğı','otoparkı','otoparkü'],a:1,why:'<b>park</b> односложное и k не меняет, даже внутри otopark. Гласная a выбирает -ı: otelin otoparkı.'},
+    {t:'c',q:'На колонке написано motorin. Это:',o:['Моторное масло','Дизельное топливо','Бензин 95'],a:1,why:'<b>motorin</b> это дизель. Бензин 95 на колонке называется kurşunsuz 95.'},
+    {t:'i',q:'Машина с каско: kasko___ araç',ans:['lu','kaskolu'],ph:'окончание',why:'В корне последняя гласная <b>o</b>, значит <b>-lu</b>: kaskolu araç.'},
+    {t:'i',q:'Бензина на 50 лир: elli lira___ benzin',ans:['lık','liralık'],ph:'окончание',why:'"На сколько" это <b>-lık</b>. Последняя гласная a, поэтому lık: elli liralık benzin.'},
+    {t:'o',q:'Собери по-турецки: "Я взял эту машину напрокат вчера"',words:['kiraladım','Ben','dün','bu arabayı'],ans:'Ben bu arabayı dün kiraladım',why:'Подлежащее, дополнение, время, а <b>глагол в конец</b>: Ben bu arabayı dün kiraladım.'},
+    {t:'c',q:'Авария, есть пострадавшие. Куда звонишь первым делом?',o:['157','112','Только в прокат'],a:1,why:'<b>112</b> единый номер экстренных служб. 157 это справочная для иностранцев. В прокат позвони тоже, но после.'}
+  ];
+  var exList=$('#exList'),score=0,done=0;
+  function upd(){$('#scoreTxt').textContent='Верно: '+score+' из '+EX.length;$('#scoreBar').style.width=(score/EX.length*100)+'%';if(done===EX.length)toast(score>=8?'Права по турецкому почти в кармане.':'Вернись к разделам, где ошибся, и пройди ещё раз')}
+  function norm(s){return s.toLocaleLowerCase('tr').replace(/\s+/g,' ').trim()}
+  function renderEx(){exList.innerHTML='';score=0;done=0;upd();
+    EX.forEach(function(d,i){var c=document.createElement('div');c.className='exq';var type=d.t==='c'?'выбери':d.t==='i'?'впиши':'собери';
+      c.innerHTML='<div class="exhead"><span class="num">/'+String(i+1).padStart(2,'0')+'</span><span class="type">'+type+'</span></div><p class="q">'+d.q+'</p>';
+      function fin(ok){done++;if(ok)score++;upd()}
+      if(d.t==='c')choiceUI(c,d,fin);
+      else if(d.t==='i'){var f=document.createElement('form');f.className='typein';f.innerHTML='<input lang="tr" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+d.ph+'" aria-label="Ответ"><button class="btn yellow sm" type="submit">Проверить</button>';
+        var k=document.createElement('div');k.className='trk';['ı','ğ','ş','ç','ö','ü'].forEach(function(ch){var b=document.createElement('button');b.type='button';b.textContent=ch;b.setAttribute('aria-label','Вставить '+ch);b.addEventListener('click',function(){var inp=$('input',f);inp.value+=ch;inp.focus()});k.appendChild(b)});
+        f.addEventListener('submit',function(e){e.preventDefault();var inp=$('input',f);if(!inp.value.trim()){inp.focus();return}var ok=d.ans.indexOf(norm(inp.value))>-1;inp.disabled=true;$('button',f).disabled=true;$$('button',k).forEach(function(b){b.disabled=true});showWhy(c,ok,(ok?'':'Правильно: <b>'+d.ans[0]+'</b>. ')+d.why);fin(ok)});
+        c.appendChild(f);c.appendChild(k)}
+      else{var ans=document.createElement('div');ans.className='ord ans';ans.setAttribute('aria-label','Твой ответ');var pool=document.createElement('div');pool.className='ord';
+        d.words.forEach(function(w){var b=document.createElement('button');b.type='button';b.textContent=w;b.lang='tr';b.addEventListener('click',function(){if(c.classList.contains('ok')||c.classList.contains('no'))return;(b.parentNode===pool?ans:pool).appendChild(b);if(!pool.children.length){var got=$$('button',ans).map(function(x){return x.textContent}).join(' ');var ok=got===d.ans;showWhy(c,ok,(ok?'':'Правильно: <b>'+d.ans+'</b>. ')+d.why);fin(ok)}});pool.appendChild(b)});
+        c.appendChild(ans);c.appendChild(pool)}
+      exList.appendChild(c)})}
+  renderEx();$('#exReset').addEventListener('click',renderEx);
+
+  /* ---------- videos ---------- */
+  var vids=$$('video[data-src]');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.getAttribute('data-src');if(!reduce){var p=v.play();p&&p.catch&&p.catch(function(){})}}else v.pause()})},{threshold:.35});vids.forEach(function(v){io.observe(v)})}
+
+  /* ---------- HGS ---------- */
+  function hgsRun(){if(reduce||!window.gsap){$('#hrec').style.opacity=1;$('#hbar').style.transform='rotate(-70deg)';return}
+    var car=$('#hcar'),box=$('#hgs');gsap.killTweensOf([car,'#hbar','#hbip','#hrec']);
+    var W=box.clientWidth;gsap.set(car,{x:0});gsap.set('#hbar',{rotation:0});gsap.set(['#hbip','#hrec'],{opacity:0,y:6});
+    gsap.timeline().to(car,{x:W*.42,duration:1.1,ease:'power1.inOut'}).to('#hbip',{opacity:1,y:0,duration:.2}).to('#hbar',{rotation:-70,duration:.35,ease:'back.out(2)'},'<').to(car,{x:W*1.05,duration:1.2,ease:'power1.in'},'+=.15').to('#hrec',{opacity:1,y:0,duration:.3},'-=.6').to('#hbip',{opacity:0,duration:.2},'-=.8').to('#hbar',{rotation:0,duration:.4},'-=.3')}
+  $('#hagain').addEventListener('click',hgsRun);
+
+  /* ---------- GSAP scroll animations ---------- */
+  function initG(){
+    if(!window.gsap){hgsRun();return}
+    if(window.ScrollTrigger)gsap.registerPlugin(ScrollTrigger);
+    var mm=gsap.matchMedia();
+    mm.add('(prefers-reduced-motion: no-preference)',function(){
+      gsap.from('#heroH .w',{y:40,opacity:0,duration:.7,stagger:.06,ease:'power3.out'});
+      gsap.from('#stage .tag',{scale:.6,opacity:0,duration:.6,stagger:.12,delay:.4,ease:'back.out(2)'});
+      gsap.to('#stage .tag',{y:'-=8',duration:2.2,ease:'sine.inOut',yoyo:true,repeat:-1,stagger:{each:.4,from:'random'}});
+      gsap.fromTo('#pcar',{x:-180},{x:function(){return $('#stage').clientWidth*.35},duration:1.8,ease:'power2.out',delay:.3});
+      gsap.to('#pcar svg',{y:-2,duration:.18,repeat:-1,yoyo:true,ease:'none'});
+      if(!window.ScrollTrigger)return;
+      // section visuals: pixels assemble, tags drop with a bounce
+      $$('.vis, .scard').forEach(function(v){var rects=$$('.pix rect',v),tags=$$('.tag',v),px=$('.pix',v);
+        var tl=gsap.timeline({scrollTrigger:{trigger:v,start:'top 85%',once:true}});
+        if(rects.length)tl.fromTo(rects,{opacity:0},{opacity:1,duration:.01,stagger:{each:.9/rects.length,from:'random'},immediateRender:true},0);
+        if(tags.length)tl.fromTo(tags,{y:-170,rotation:function(){return gsap.utils.random(-40,40)},opacity:0},{y:0,rotation:function(i,el){return el.classList.contains('t1')?-7:el.classList.contains('t2')?7:4},opacity:1,duration:1.1,ease:'bounce.out',stagger:.14,immediateRender:true},.15);
+        if(px&&v.classList.contains('vis')){tl.add(function(){gsap.to(px,{y:-6,duration:1.4,ease:'sine.inOut',yoyo:true,repeat:-1})});
+}
+      });
+      // generic reveal
+      $$('.route .rc, .vc, .sg, .mc, .fact, .card.hov, .flip, .tgl, .vid, .rev').forEach(function(el){gsap.from(el,{y:30,opacity:0,duration:.6,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 92%',once:true}})});
+      $$('.h2').forEach(function(h){gsap.from(h,{y:40,opacity:0,duration:.8,ease:'power3.out',scrollTrigger:{trigger:h,start:'top 88%',once:true}})});
+      // story cards tilt
+      $$('.scard').forEach(function(c,i){gsap.from(c,{rotation:i%2?4:-4,y:60,opacity:0,duration:.8,ease:'power3.out',scrollTrigger:{trigger:c,start:'top 90%',once:true}})});
+      // timeline scrub
+      var track=$('#track'),ticks=$$('.tk',track);
+      var tl=gsap.timeline({scrollTrigger:{trigger:'#tline',start:'top 75%',end:'bottom 45%',scrub:.6,invalidateOnRefresh:true,onUpdate:function(s){var p=s.progress;ticks.forEach(function(t,i){t.classList.toggle('on',p>=i/6-.01)})}}});
+      tl.to('#tcar',{x:function(){return track.clientWidth},ease:'none'},0).to('#tfill',{scaleX:1,ease:'none'},0).from('#tlres',{scale:.8,opacity:.3,duration:.25},.8);
+      // table rows reveal
+      $$('.tbl').forEach(function(t){gsap.from($$('.trow',t),{x:-24,opacity:0,duration:.45,stagger:.06,ease:'power2.out',scrollTrigger:{trigger:t,start:'top 85%',once:true}})});
+      // builders: animate on first view
+      ScrollTrigger.create({trigger:'#builder',start:'top 75%',once:true,onEnter:function(){popIn($('#blocks'))}});
+      ScrollTrigger.create({trigger:'#izafet',start:'top 75%',once:true,onEnter:function(){buildIz(0,true)}});
+      ScrollTrigger.create({trigger:'#pas',start:'top 75%',once:true,onEnter:function(){buildP(0,true)}});
+      ScrollTrigger.create({trigger:'#li',start:'top 75%',once:true,onEnter:function(){buildL(0,true)}});
+      ScrollTrigger.create({trigger:'#kira',start:'top 78%',once:true,onEnter:function(){popIn($('#kira .blocks'))}});
+      ScrollTrigger.create({trigger:'#sov',start:'top 60%',once:true,onEnter:function(){setTimeout(function(){if(!sovTr)sovSet(true,true)},500)}});
+      ScrollTrigger.create({trigger:'#hgs',start:'top 75%',once:true,onEnter:hgsRun});
+      // chat bubbles
+      gsap.from('#chat .bub',{y:24,opacity:0,duration:.5,stagger:.35,ease:'power2.out',scrollTrigger:{trigger:'#chat',start:'top 80%',once:true}});
+      // counters
+      $$('.count').forEach(function(el){var to=+el.getAttribute('data-to'),o={v:0};gsap.to(o,{v:to,duration:1.6,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 90%',once:true},onUpdate:function(){el.textContent=Math.round(o.v)}})});
+      // bars
+      if($('#bars'))gsap.from('#bars .bx',{scaleY:0,duration:1,stagger:.15,ease:'power3.out',scrollTrigger:{trigger:'#bars',start:'top 85%',once:true}});
+      // cheat sheet lines
+      gsap.from('.cheat li',{x:-20,opacity:0,duration:.45,stagger:.1,scrollTrigger:{trigger:'.cheat',start:'top 85%',once:true}});
+    });
+    mm.add('(prefers-reduced-motion: reduce)',function(){hgsRun();$$('.tk').forEach(function(t){t.classList.add('on')});$('#tfill').style.transform='scaleX(1)';var tc=$('#tcar');tc.style.left='100%'});
+    window.addEventListener('load',function(){window.ScrollTrigger&&ScrollTrigger.refresh()});
+  }
+  if(document.readyState==='complete')initG();else window.addEventListener('load',initG);
+})();
+</script>
+
+</body>
+</html>
